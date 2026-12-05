@@ -1,0 +1,3870 @@
+{
+  "generated_at": "2026-12-05T09:53:17Z",
+  "engine_mode": "local",
+  "datapack_id": "memogrid-enterprise-ops",
+  "task_count": 15,
+  "agent_roster": [
+    {
+      "name": "TriageAgent",
+      "role": "Incident Classifier & Context Router",
+      "meko_primitives": "context_search, memory_add"
+    },
+    {
+      "name": "InvestigatorAgent",
+      "role": "Root-Cause & Learning Correlator",
+      "meko_primitives": "search_learnings, memory_search, increment_learning_reuse"
+    },
+    {
+      "name": "ResolverAgent",
+      "role": "Remediation Planner & Artifact Author",
+      "meko_primitives": "save_artifact, log_conversation"
+    },
+    {
+      "name": "AuditorAgent",
+      "role": "Quality Verifier & Memory Steward",
+      "meko_primitives": "record_learning, record_decision_trace, track_token_usage"
+    }
+  ],
+  "baseline_summary": {
+    "mode": "baseline",
+    "task_count": 15,
+    "total_prompt_tokens": 181050,
+    "total_completion_tokens": 3525,
+    "total_tokens": 184575,
+    "avg_tokens_per_task": 12305.0,
+    "total_latency_ms": 19711.48,
+    "avg_latency_ms": 1314.1,
+    "total_cost_usd": 0.596025,
+    "avg_quality_score": 0.8983,
+    "learning_reuse_hits": 0,
+    "unique_learnings_created": 0
+  },
+  "meko_summary": {
+    "mode": "meko",
+    "task_count": 15,
+    "total_prompt_tokens": 10064,
+    "total_completion_tokens": 3083,
+    "total_tokens": 13147,
+    "avg_tokens_per_task": 876.5,
+    "total_latency_ms": 9910.69,
+    "avg_latency_ms": 660.71,
+    "total_cost_usd": 0.076437,
+    "avg_quality_score": 0.9867,
+    "learning_reuse_hits": 10,
+    "unique_learnings_created": 5
+  },
+  "token_reduction_pct": 92.88,
+  "prompt_token_reduction_pct": 94.44,
+  "cost_savings_usd": 0.519588,
+  "cost_reduction_pct": 87.18,
+  "latency_reduction_pct": 49.72,
+  "quality_delta": 0.0884,
+  "round_breakdown": [
+    {
+      "round": 1,
+      "label": "Round 1 (Cold Start \u2014 Hybrid Runbook Retrieval)",
+      "baseline_tokens": 39903,
+      "meko_tokens": 4708,
+      "token_reduction_pct": 88.2,
+      "baseline_avg_quality": 0.9718,
+      "meko_avg_quality": 0.98,
+      "learning_hits": 0
+    },
+    {
+      "round": 2,
+      "label": "Round 2 (Warm Memory \u2014 First Learning Reuse)",
+      "baseline_tokens": 61794,
+      "meko_tokens": 4224,
+      "token_reduction_pct": 93.16,
+      "baseline_avg_quality": 0.8728,
+      "meko_avg_quality": 0.99,
+      "learning_hits": 5
+    },
+    {
+      "round": 3,
+      "label": "Round 3 (Mature Memory \u2014 Compounded Savings)",
+      "baseline_tokens": 82878,
+      "meko_tokens": 4215,
+      "token_reduction_pct": 94.91,
+      "baseline_avg_quality": 0.8504,
+      "meko_avg_quality": 0.99,
+      "learning_hits": 5
+    }
+  ],
+  "per_task_comparison": [
+    {
+      "task_id": "INC-101",
+      "round_num": 1,
+      "cluster": "yb-tserver-raft-lag",
+      "title": "Ledger YugabyteDB p99 write latency spiked to 2.4s in us-east-1",
+      "baseline_tokens": 6193,
+      "meko_tokens": 1067,
+      "token_reduction_pct": 82.77,
+      "baseline_latency_ms": 998.74,
+      "meko_latency_ms": 694.83,
+      "baseline_cost_usd": 0.021627,
+      "meko_cost_usd": 0.005913,
+      "baseline_quality": 0.98,
+      "meko_quality": 0.98,
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-da071730",
+      "artifact_id": "art-inc-101"
+    },
+    {
+      "task_id": "INC-102",
+      "round_num": 1,
+      "cluster": "oauth-jwks-rotation",
+      "title": "API Gateway returning 14% HTTP 401 errors after IdP key rotation",
+      "baseline_tokens": 7101,
+      "meko_tokens": 980,
+      "token_reduction_pct": 86.2,
+      "baseline_latency_ms": 1042.12,
+      "meko_latency_ms": 676.24,
+      "baseline_cost_usd": 0.024279,
+      "meko_cost_usd": 0.005532,
+      "baseline_quality": 0.9773,
+      "meko_quality": 0.98,
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-d644ad73",
+      "artifact_id": "art-inc-102"
+    },
+    {
+      "task_id": "INC-103",
+      "round_num": 1,
+      "cluster": "kafka-rebalance-storm",
+      "title": "Payments Kafka consumer group stuck in rebalance loop with duplicate webhooks",
+      "baseline_tokens": 7991,
+      "meko_tokens": 851,
+      "token_reduction_pct": 89.35,
+      "baseline_latency_ms": 1085.59,
+      "meko_latency_ms": 675.92,
+      "baseline_cost_usd": 0.026889,
+      "meko_cost_usd": 0.005145,
+      "baseline_quality": 0.9722,
+      "meko_quality": 0.98,
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-2727dfa8",
+      "artifact_id": "art-inc-103"
+    },
+    {
+      "task_id": "INC-104",
+      "round_num": 1,
+      "cluster": "pg-pool-exhaustion",
+      "title": "Checkout API throwing PoolTimeoutError despite low CPU on YSQL primary",
+      "baseline_tokens": 8886,
+      "meko_tokens": 962,
+      "token_reduction_pct": 89.17,
+      "baseline_latency_ms": 1137.0,
+      "meko_latency_ms": 693.46,
+      "baseline_cost_usd": 0.029598,
+      "meko_cost_usd": 0.005586,
+      "baseline_quality": 0.9673,
+      "meko_quality": 0.98,
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-c0995b9e",
+      "artifact_id": "art-inc-104"
+    },
+    {
+      "task_id": "INC-105",
+      "round_num": 1,
+      "cluster": "tls-mtls-chain-expiry",
+      "title": "gRPC inter-service calls failing with CERTIFICATE_VERIFY_FAILED after CA rotation",
+      "baseline_tokens": 9732,
+      "meko_tokens": 848,
+      "token_reduction_pct": 91.29,
+      "baseline_latency_ms": 1169.29,
+      "meko_latency_ms": 672.94,
+      "baseline_cost_usd": 0.03198,
+      "meko_cost_usd": 0.005112,
+      "baseline_quality": 0.9624,
+      "meko_quality": 0.98,
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-9e9b6782",
+      "artifact_id": "art-inc-105"
+    },
+    {
+      "task_id": "INC-201",
+      "round_num": 2,
+      "cluster": "yb-tserver-raft-lag",
+      "title": "Inventory YugabyteDB cluster experiencing leader step-downs in ap-south-1",
+      "baseline_tokens": 10677,
+      "meko_tokens": 873,
+      "token_reduction_pct": 91.82,
+      "baseline_latency_ms": 1233.33,
+      "meko_latency_ms": 667.61,
+      "baseline_cost_usd": 0.034947,
+      "meko_cost_usd": 0.005067,
+      "baseline_quality": 0.9574,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-da071730"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-201"
+    },
+    {
+      "task_id": "INC-202",
+      "round_num": 2,
+      "cluster": "oauth-jwks-rotation",
+      "title": "Mobile BFF returning 401 Unauthorized spike following Okta signing key rollover",
+      "baseline_tokens": 11522,
+      "meko_tokens": 822,
+      "token_reduction_pct": 92.87,
+      "baseline_latency_ms": 1266.65,
+      "meko_latency_ms": 641.36,
+      "baseline_cost_usd": 0.037338,
+      "meko_cost_usd": 0.004782,
+      "baseline_quality": 0.8274,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-d644ad73"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-202"
+    },
+    {
+      "task_id": "INC-203",
+      "round_num": 2,
+      "cluster": "kafka-rebalance-storm",
+      "title": "Notification Kafka consumers flapping with duplicate email/SMS alerts",
+      "baseline_tokens": 12363,
+      "meko_tokens": 846,
+      "token_reduction_pct": 93.16,
+      "baseline_latency_ms": 1312.9,
+      "meko_latency_ms": 647.78,
+      "baseline_cost_usd": 0.039861,
+      "meko_cost_usd": 0.004914,
+      "baseline_quality": 0.8228,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-2727dfa8"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-203"
+    },
+    {
+      "task_id": "INC-204",
+      "round_num": 2,
+      "cluster": "pg-pool-exhaustion",
+      "title": "Subscription renewal service hitting PgBouncer pool timeout during tax API calls",
+      "baseline_tokens": 13218,
+      "meko_tokens": 861,
+      "token_reduction_pct": 93.49,
+      "baseline_latency_ms": 1361.02,
+      "meko_latency_ms": 652.42,
+      "baseline_cost_usd": 0.042438,
+      "meko_cost_usd": 0.005019,
+      "baseline_quality": 0.943,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-c0995b9e"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-204"
+    },
+    {
+      "task_id": "INC-205",
+      "round_num": 2,
+      "cluster": "tls-mtls-chain-expiry",
+      "title": "Fraud scoring sidecars rejecting checkout calls with x509 unknown authority",
+      "baseline_tokens": 14014,
+      "meko_tokens": 822,
+      "token_reduction_pct": 94.13,
+      "baseline_latency_ms": 1391.67,
+      "meko_latency_ms": 643.39,
+      "baseline_cost_usd": 0.044682,
+      "meko_cost_usd": 0.004818,
+      "baseline_quality": 0.8134,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-9e9b6782"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-205"
+    },
+    {
+      "task_id": "INC-301",
+      "round_num": 3,
+      "cluster": "yb-tserver-raft-lag",
+      "title": "Analytics YugabyteDB write stall in eu-central-1 during nightly ETL",
+      "baseline_tokens": 14914,
+      "meko_tokens": 872,
+      "token_reduction_pct": 94.15,
+      "baseline_latency_ms": 1466.36,
+      "meko_latency_ms": 656.22,
+      "baseline_cost_usd": 0.047658,
+      "meko_cost_usd": 0.005064,
+      "baseline_quality": 0.9338,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-da071730"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-301"
+    },
+    {
+      "task_id": "INC-302",
+      "round_num": 3,
+      "cluster": "oauth-jwks-rotation",
+      "title": "Partner GraphQL Gateway failing auth with unknown kid after emergency key roll",
+      "baseline_tokens": 15747,
+      "meko_tokens": 812,
+      "token_reduction_pct": 94.84,
+      "baseline_latency_ms": 1493.56,
+      "meko_latency_ms": 638.29,
+      "baseline_cost_usd": 0.049953,
+      "meko_cost_usd": 0.004728,
+      "baseline_quality": 0.8039,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-d644ad73"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-302"
+    },
+    {
+      "task_id": "INC-303",
+      "round_num": 3,
+      "cluster": "kafka-rebalance-storm",
+      "title": "Shipping label Kafka group rebalancing continuously with duplicate carrier bookings",
+      "baseline_tokens": 16582,
+      "meko_tokens": 850,
+      "token_reduction_pct": 94.87,
+      "baseline_latency_ms": 1544.95,
+      "meko_latency_ms": 649.42,
+      "baseline_cost_usd": 0.052518,
+      "meko_cost_usd": 0.004938,
+      "baseline_quality": 0.7993,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-2727dfa8"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-303"
+    },
+    {
+      "task_id": "INC-304",
+      "round_num": 3,
+      "cluster": "pg-pool-exhaustion",
+      "title": "Payouts API saturating YSQL PgBouncer pool with idle-in-transaction sessions",
+      "baseline_tokens": 17428,
+      "meko_tokens": 859,
+      "token_reduction_pct": 95.07,
+      "baseline_latency_ms": 1590.4,
+      "meko_latency_ms": 657.23,
+      "baseline_cost_usd": 0.055044,
+      "meko_cost_usd": 0.005001,
+      "baseline_quality": 0.92,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-c0995b9e"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-304"
+    },
+    {
+      "task_id": "INC-305",
+      "round_num": 3,
+      "cluster": "tls-mtls-chain-expiry",
+      "title": "Reporting mesh mTLS failures after regional intermediate CA rollover",
+      "baseline_tokens": 18207,
+      "meko_tokens": 822,
+      "token_reduction_pct": 95.49,
+      "baseline_latency_ms": 1617.9,
+      "meko_latency_ms": 643.58,
+      "baseline_cost_usd": 0.057213,
+      "meko_cost_usd": 0.004818,
+      "baseline_quality": 0.795,
+      "meko_quality": 0.99,
+      "reused_learning_ids": [
+        "lrn-9e9b6782"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-305"
+    }
+  ],
+  "datapack_snapshot": {
+    "datapack_id": "memogrid-enterprise-ops",
+    "engine_mode": "local",
+    "counts": {
+      "knowledge": 8,
+      "memories": 30,
+      "learnings": 5,
+      "artifacts": 15,
+      "conversations": 60,
+      "decision_traces": 30,
+      "token_usage": 120
+    },
+    "learnings": [
+      {
+        "learning_id": "lrn-da071730",
+        "datapack_id": "memogrid-enterprise-ops",
+        "cluster": "yb-tserver-raft-lag",
+        "error_signature": "RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=44GB",
+        "root_cause": "RocksDB SST compaction backpressure saturating NVMe IOPS causing Raft leader lease timeouts",
+        "verified_fix": [
+          "Inspect yb-tserver /metrics for rocksdb_num_files_at_level0 and NVMe queue depth",
+          "Throttle rocksdb_max_background_compactions via yb-ts-cli",
+          "Rebalance tablet leaders away from saturated AZ using yb-admin set_preferred_zones",
+          "Upgrade storage IOPS tier or tune tablet splitting threshold"
+        ],
+        "authored_by": "AuditorAgent",
+        "confidence": 0.98,
+        "source_task_id": "INC-101",
+        "reuse_count": 2,
+        "created_at": "2026-12-05T09:53:12Z"
+      },
+      {
+        "learning_id": "lrn-d644ad73",
+        "datapack_id": "memogrid-enterprise-ops",
+        "cluster": "oauth-jwks-rotation",
+        "error_signature": "JWTVerificationError: unknown kid='rsa-2026-q4' | HTTP 401 burst",
+        "root_cause": "Stale in-memory JWKS cache on API Gateway pods missing newly rotated IdP signing kid",
+        "verified_fix": [
+          "Verify new kid is live at IdP .well-known/jwks.json",
+          "Trigger immediate JWKS cache invalidation on gateway pods",
+          "Enable unknown-kid eager refetch with rate-limit guard",
+          "Enforce 24h dual-key overlap window in IdP rotation policy"
+        ],
+        "authored_by": "AuditorAgent",
+        "confidence": 0.98,
+        "source_task_id": "INC-102",
+        "reuse_count": 2,
+        "created_at": "2026-12-05T09:53:12Z"
+      },
+      {
+        "learning_id": "lrn-2727dfa8",
+        "datapack_id": "memogrid-enterprise-ops",
+        "cluster": "kafka-rebalance-storm",
+        "error_signature": "CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+        "root_cause": "Slow synchronous webhook HTTP handlers exceeding max.poll.interval.ms causing Kafka rebalance storms and duplicate deliveries",
+        "verified_fix": [
+          "Switch partition assignor to CooperativeStickyAssignor",
+          "Lower max.poll.records to 100 and raise max.poll.interval.ms to 600000ms",
+          "Enforce event_id idempotency key constraint in webhook sink",
+          "Offload blocking webhook HTTP calls to async worker queue"
+        ],
+        "authored_by": "AuditorAgent",
+        "confidence": 0.98,
+        "source_task_id": "INC-103",
+        "reuse_count": 2,
+        "created_at": "2026-12-05T09:53:12Z"
+      },
+      {
+        "learning_id": "lrn-c0995b9e",
+        "datapack_id": "memogrid-enterprise-ops",
+        "cluster": "pg-pool-exhaustion",
+        "error_signature": "PoolTimeoutError: connection pool exhausted | 92% idle in transaction",
+        "root_cause": "Leaked ORM transactions left idle in transaction during external HTTP calls exhausting PgBouncer connection pool",
+        "verified_fix": [
+          "Terminate leaked idle-in-transaction sessions via pg_terminate_backend",
+          "Set idle_in_transaction_session_timeout = '30s' at DB level",
+          "Move external HTTP/RPC calls outside open SQL transaction blocks",
+          "Configure PgBouncer transaction pooling and per-service connection caps"
+        ],
+        "authored_by": "AuditorAgent",
+        "confidence": 0.98,
+        "source_task_id": "INC-104",
+        "reuse_count": 2,
+        "created_at": "2026-12-05T09:53:13Z"
+      },
+      {
+        "learning_id": "lrn-9e9b6782",
+        "datapack_id": "memogrid-enterprise-ops",
+        "cluster": "tls-mtls-chain-expiry",
+        "error_signature": "TLS error: 268435581 CERTIFICATE_VERIFY_FAILED | unknown authority",
+        "root_cause": "Intermediate mTLS CA rotation did not propagate dual-root trust bundle to older Envoy sidecars",
+        "verified_fix": [
+          "Verify leaf and intermediate cert chain mismatch using openssl s_client",
+          "Publish dual-root trust bundle with old and new intermediate CAs",
+          "Rolling restart stale sidecar proxies to reload merged SDS trust store",
+          "Add Prometheus alerting for certificate expiry and trust-bundle drift"
+        ],
+        "authored_by": "AuditorAgent",
+        "confidence": 0.98,
+        "source_task_id": "INC-105",
+        "reuse_count": 2,
+        "created_at": "2026-12-05T09:53:13Z"
+      }
+    ],
+    "knowledge_docs": [
+      {
+        "doc_id": "kb-auth-jwks-02",
+        "title": "OAuth2 / OIDC JWKS Key Rotation & 401 Burst Mitigation",
+        "category": "security-auth"
+      },
+      {
+        "doc_id": "kb-cdn-cache-06",
+        "title": "Edge CDN Cache Stampede & Origin Shield Configuration Guide",
+        "category": "edge-networking"
+      },
+      {
+        "doc_id": "kb-dns-ndots-08",
+        "title": "Kubernetes CoreDNS Latency & ndots:5 Resolution Amplification",
+        "category": "networking"
+      },
+      {
+        "doc_id": "kb-k8s-oom-07",
+        "title": "Kubernetes Pod OOMKilled & JVM Heap Ergonomics Runbook",
+        "category": "infrastructure"
+      },
+      {
+        "doc_id": "kb-kafka-rebalance-03",
+        "title": "Kafka Consumer Group Rebalance Storm & Duplicate Webhook Prevention",
+        "category": "messaging"
+      },
+      {
+        "doc_id": "kb-pg-pool-04",
+        "title": "PostgreSQL / YSQL Connection Pool Exhaustion & Idle-in-Transaction Leaks",
+        "category": "database"
+      },
+      {
+        "doc_id": "kb-tls-mtls-05",
+        "title": "Service Mesh mTLS Intermediate CA Expiry & Handshake Failures",
+        "category": "networking-security"
+      },
+      {
+        "doc_id": "kb-yb-raft-01",
+        "title": "YugabyteDB Raft Consensus Lag & Tablet Compaction Runbook",
+        "category": "database"
+      }
+    ]
+  },
+  "decision_traces": [
+    {
+      "trace_id": "tr-meko-inc-101",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-101",
+      "task_title": "Ledger YugabyteDB p99 write latency spiked to 2.4s in us-east-1",
+      "cluster": "yb-tserver-raft-lag",
+      "mode": "meko",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:12Z",
+      "completed_at": "2026-12-05T09:53:12Z",
+      "total_prompt_tokens": 841,
+      "total_completion_tokens": 226,
+      "total_tokens": 1067,
+      "estimated_cost_usd": 0.005913,
+      "total_latency_ms": 694.83,
+      "quality_score": 0.98,
+      "root_cause_identified": "RocksDB SST compaction backpressure saturating NVMe IOPS causing Raft leader lease timeouts",
+      "recommended_actions": [
+        "Inspect yb-tserver /metrics for rocksdb_num_files_at_level0 and NVMe queue depth",
+        "Throttle rocksdb_max_background_compactions via yb-ts-cli",
+        "Rebalance tablet leaders away from saturated AZ using yb-admin set_preferred_zones",
+        "Upgrade storage IOPS tier or tune tablet splitting threshold"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-da071730",
+      "artifact_id": "art-inc-101",
+      "explanation_60s": "[Meko Mode \u2014 Cold Start Distillation] TriageAgent pulled only the top-1 relevant runbook excerpt via Meko hybrid search (skipping 7 unrelated runbooks). InvestigatorAgent confirmed root cause, ResolverAgent saved `art-inc-101`, and AuditorAgent distilled verified learning `lrn-da071730` for future rounds \u2014 consuming only 1,067 tokens ($0.0059) at quality 0.98.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Ledger YugabyteDB p99 write latency spiked to 2.4s in us-east-1 RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=44GB yugabytedb raft compaction tserver latency",
+          "retrieved_ids": [
+            "kb-pg-pool-04"
+          ],
+          "retrieved_summary": "Retrieved top-1 compact runbook excerpt (kb-pg-pool-04) instead of 8 full runbooks.",
+          "prompt_tokens": 249,
+          "completion_tokens": 47,
+          "total_tokens": 296,
+          "latency_ms": 169.17,
+          "decision_rationale": "Classified INC-101 into cluster `yb-tserver-raft-lag` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-d458c1d724"
+          ],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_hybrid_runbook_diagnosis",
+          "query": "yb-tserver-raft-lag RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=44GB",
+          "retrieved_ids": [
+            "kb-pg-pool-04",
+            "mem-d458c1d724"
+          ],
+          "retrieved_summary": "Diagnosed from compact runbook slice + 1 shared memory hits.",
+          "prompt_tokens": 263,
+          "completion_tokens": 51,
+          "total_tokens": 314,
+          "latency_ms": 170.37,
+          "decision_rationale": "Derived root cause from compact runbook excerpt without full-history replay.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "yb-tserver-raft-lag",
+          "retrieved_ids": [
+            "kb-pg-pool-04",
+            "mem-d458c1d724"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 147,
+          "completion_tokens": 92,
+          "total_tokens": 239,
+          "latency_ms": 208.88,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-101.",
+          "written_ids": [
+            "art-inc-101"
+          ],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-101",
+          "retrieved_ids": [],
+          "retrieved_summary": "Wrote reusable learning lrn-da071730 to shared datapack.",
+          "prompt_tokens": 182,
+          "completion_tokens": 36,
+          "total_tokens": 218,
+          "latency_ms": 146.41,
+          "decision_rationale": "Audit PASS for INC-101: quality=0.98. Distilled new shared learning lrn-da071730 into datapack `memogrid-enterprise-ops`.",
+          "written_ids": [
+            "lrn-da071730",
+            "mem-a401133a61"
+          ],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-102",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-102",
+      "task_title": "API Gateway returning 14% HTTP 401 errors after IdP key rotation",
+      "cluster": "oauth-jwks-rotation",
+      "mode": "meko",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:12Z",
+      "completed_at": "2026-12-05T09:53:12Z",
+      "total_prompt_tokens": 764,
+      "total_completion_tokens": 216,
+      "total_tokens": 980,
+      "estimated_cost_usd": 0.005532,
+      "total_latency_ms": 676.24,
+      "quality_score": 0.98,
+      "root_cause_identified": "Stale in-memory JWKS cache on API Gateway pods missing newly rotated IdP signing kid",
+      "recommended_actions": [
+        "Verify new kid is live at IdP .well-known/jwks.json",
+        "Trigger immediate JWKS cache invalidation on gateway pods",
+        "Enable unknown-kid eager refetch with rate-limit guard",
+        "Enforce 24h dual-key overlap window in IdP rotation policy"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-d644ad73",
+      "artifact_id": "art-inc-102",
+      "explanation_60s": "[Meko Mode \u2014 Cold Start Distillation] TriageAgent pulled only the top-1 relevant runbook excerpt via Meko hybrid search (skipping 7 unrelated runbooks). InvestigatorAgent confirmed root cause, ResolverAgent saved `art-inc-102`, and AuditorAgent distilled verified learning `lrn-d644ad73` for future rounds \u2014 consuming only 980 tokens ($0.0055) at quality 0.98.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "API Gateway returning 14% HTTP 401 errors after IdP key rotation JWTVerificationError: unknown kid='rsa-2026-q4' | HTTP 401 burst oauth2 jwks jwt 401 gateway",
+          "retrieved_ids": [
+            "kb-auth-jwks-02"
+          ],
+          "retrieved_summary": "Retrieved top-1 compact runbook excerpt (kb-auth-jwks-02) instead of 8 full runbooks.",
+          "prompt_tokens": 221,
+          "completion_tokens": 45,
+          "total_tokens": 266,
+          "latency_ms": 162.33,
+          "decision_rationale": "Classified INC-102 into cluster `oauth-jwks-rotation` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-089aeb1112"
+          ],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_hybrid_runbook_diagnosis",
+          "query": "oauth-jwks-rotation JWTVerificationError: unknown kid='rsa-2026-q4' | HTTP 401 burst",
+          "retrieved_ids": [
+            "kb-auth-jwks-02",
+            "mem-089aeb1112"
+          ],
+          "retrieved_summary": "Diagnosed from compact runbook slice + 1 shared memory hits.",
+          "prompt_tokens": 232,
+          "completion_tokens": 53,
+          "total_tokens": 285,
+          "latency_ms": 171.11,
+          "decision_rationale": "Derived root cause from compact runbook excerpt without full-history replay.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "oauth-jwks-rotation",
+          "retrieved_ids": [
+            "kb-auth-jwks-02",
+            "mem-089aeb1112"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 139,
+          "completion_tokens": 82,
+          "total_tokens": 221,
+          "latency_ms": 196.94,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-102.",
+          "written_ids": [
+            "art-inc-102"
+          ],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-102",
+          "retrieved_ids": [],
+          "retrieved_summary": "Wrote reusable learning lrn-d644ad73 to shared datapack.",
+          "prompt_tokens": 172,
+          "completion_tokens": 36,
+          "total_tokens": 208,
+          "latency_ms": 145.86,
+          "decision_rationale": "Audit PASS for INC-102: quality=0.98. Distilled new shared learning lrn-d644ad73 into datapack `memogrid-enterprise-ops`.",
+          "written_ids": [
+            "lrn-d644ad73",
+            "mem-dc506e92ff"
+          ],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-103",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-103",
+      "task_title": "Payments Kafka consumer group stuck in rebalance loop with duplicate webhooks",
+      "cluster": "kafka-rebalance-storm",
+      "mode": "meko",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:12Z",
+      "completed_at": "2026-12-05T09:53:13Z",
+      "total_prompt_tokens": 635,
+      "total_completion_tokens": 216,
+      "total_tokens": 851,
+      "estimated_cost_usd": 0.005145,
+      "total_latency_ms": 675.92,
+      "quality_score": 0.98,
+      "root_cause_identified": "Slow synchronous webhook HTTP handlers exceeding max.poll.interval.ms causing Kafka rebalance storms and duplicate deliveries",
+      "recommended_actions": [
+        "Switch partition assignor to CooperativeStickyAssignor",
+        "Lower max.poll.records to 100 and raise max.poll.interval.ms to 600000ms",
+        "Enforce event_id idempotency key constraint in webhook sink",
+        "Offload blocking webhook HTTP calls to async worker queue"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-2727dfa8",
+      "artifact_id": "art-inc-103",
+      "explanation_60s": "[Meko Mode \u2014 Cold Start Distillation] TriageAgent pulled only the top-1 relevant runbook excerpt via Meko hybrid search (skipping 7 unrelated runbooks). InvestigatorAgent confirmed root cause, ResolverAgent saved `art-inc-103`, and AuditorAgent distilled verified learning `lrn-2727dfa8` for future rounds \u2014 consuming only 851 tokens ($0.0051) at quality 0.98.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Payments Kafka consumer group stuck in rebalance loop with duplicate webhooks CommitFailedException: member revoked | max.poll.interval.ms exceeded kafka rebalance consumer webhook idempotency",
+          "retrieved_ids": [
+            "lrn-d644ad73"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-d644ad73 via Meko hybrid search.",
+          "prompt_tokens": 121,
+          "completion_tokens": 40,
+          "total_tokens": 161,
+          "latency_ms": 157.64,
+          "decision_rationale": "Classified INC-103 into cluster `kafka-rebalance-storm` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-ebdea734d9"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_hybrid_runbook_diagnosis",
+          "query": "kafka-rebalance-storm CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+          "retrieved_ids": [
+            "kb-pg-pool-04",
+            "mem-ebdea734d9"
+          ],
+          "retrieved_summary": "Diagnosed from compact runbook slice + 1 shared memory hits.",
+          "prompt_tokens": 194,
+          "completion_tokens": 59,
+          "total_tokens": 253,
+          "latency_ms": 176.13,
+          "decision_rationale": "Derived root cause from compact runbook excerpt without full-history replay.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "kafka-rebalance-storm",
+          "retrieved_ids": [
+            "kb-pg-pool-04",
+            "mem-ebdea734d9"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 144,
+          "completion_tokens": 81,
+          "total_tokens": 225,
+          "latency_ms": 196.07,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-103.",
+          "written_ids": [
+            "art-inc-103"
+          ],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-103",
+          "retrieved_ids": [],
+          "retrieved_summary": "Wrote reusable learning lrn-2727dfa8 to shared datapack.",
+          "prompt_tokens": 176,
+          "completion_tokens": 36,
+          "total_tokens": 212,
+          "latency_ms": 146.08,
+          "decision_rationale": "Audit PASS for INC-103: quality=0.98. Distilled new shared learning lrn-2727dfa8 into datapack `memogrid-enterprise-ops`.",
+          "written_ids": [
+            "lrn-2727dfa8",
+            "mem-a3dbd00a07"
+          ],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-104",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-104",
+      "task_title": "Checkout API throwing PoolTimeoutError despite low CPU on YSQL primary",
+      "cluster": "pg-pool-exhaustion",
+      "mode": "meko",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:13Z",
+      "completed_at": "2026-12-05T09:53:13Z",
+      "total_prompt_tokens": 737,
+      "total_completion_tokens": 225,
+      "total_tokens": 962,
+      "estimated_cost_usd": 0.005586,
+      "total_latency_ms": 693.46,
+      "quality_score": 0.98,
+      "root_cause_identified": "Leaked ORM transactions left idle in transaction during external HTTP calls exhausting PgBouncer connection pool",
+      "recommended_actions": [
+        "Terminate leaked idle-in-transaction sessions via pg_terminate_backend",
+        "Set idle_in_transaction_session_timeout = '30s' at DB level",
+        "Move external HTTP/RPC calls outside open SQL transaction blocks",
+        "Configure PgBouncer transaction pooling and per-service connection caps"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-c0995b9e",
+      "artifact_id": "art-inc-104",
+      "explanation_60s": "[Meko Mode \u2014 Cold Start Distillation] TriageAgent pulled only the top-1 relevant runbook excerpt via Meko hybrid search (skipping 7 unrelated runbooks). InvestigatorAgent confirmed root cause, ResolverAgent saved `art-inc-104`, and AuditorAgent distilled verified learning `lrn-c0995b9e` for future rounds \u2014 consuming only 962 tokens ($0.0056) at quality 0.98.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Checkout API throwing PoolTimeoutError despite low CPU on YSQL primary PoolTimeoutError: connection pool exhausted | 92% idle in transaction postgres ysql pgbouncer pool idle-in-transaction",
+          "retrieved_ids": [
+            "kb-k8s-oom-07"
+          ],
+          "retrieved_summary": "Retrieved top-1 compact runbook excerpt (kb-k8s-oom-07) instead of 8 full runbooks.",
+          "prompt_tokens": 198,
+          "completion_tokens": 46,
+          "total_tokens": 244,
+          "latency_ms": 170.39,
+          "decision_rationale": "Classified INC-104 into cluster `pg-pool-exhaustion` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-1f609367c0"
+          ],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_hybrid_runbook_diagnosis",
+          "query": "pg-pool-exhaustion PoolTimeoutError: connection pool exhausted | 92% idle in transaction",
+          "retrieved_ids": [
+            "kb-k8s-oom-07",
+            "mem-1f609367c0"
+          ],
+          "retrieved_summary": "Diagnosed from compact runbook slice + 1 shared memory hits.",
+          "prompt_tokens": 211,
+          "completion_tokens": 56,
+          "total_tokens": 267,
+          "latency_ms": 173.59,
+          "decision_rationale": "Derived root cause from compact runbook excerpt without full-history replay.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "pg-pool-exhaustion",
+          "retrieved_ids": [
+            "kb-k8s-oom-07",
+            "mem-1f609367c0"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 147,
+          "completion_tokens": 87,
+          "total_tokens": 234,
+          "latency_ms": 203.13,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-104.",
+          "written_ids": [
+            "art-inc-104"
+          ],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-104",
+          "retrieved_ids": [],
+          "retrieved_summary": "Wrote reusable learning lrn-c0995b9e to shared datapack.",
+          "prompt_tokens": 181,
+          "completion_tokens": 36,
+          "total_tokens": 217,
+          "latency_ms": 146.35,
+          "decision_rationale": "Audit PASS for INC-104: quality=0.98. Distilled new shared learning lrn-c0995b9e into datapack `memogrid-enterprise-ops`.",
+          "written_ids": [
+            "lrn-c0995b9e",
+            "mem-62bf862bc3"
+          ],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-105",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-105",
+      "task_title": "gRPC inter-service calls failing with CERTIFICATE_VERIFY_FAILED after CA rotation",
+      "cluster": "tls-mtls-chain-expiry",
+      "mode": "meko",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:13Z",
+      "completed_at": "2026-12-05T09:53:13Z",
+      "total_prompt_tokens": 634,
+      "total_completion_tokens": 214,
+      "total_tokens": 848,
+      "estimated_cost_usd": 0.005112,
+      "total_latency_ms": 672.94,
+      "quality_score": 0.98,
+      "root_cause_identified": "Intermediate mTLS CA rotation did not propagate dual-root trust bundle to older Envoy sidecars",
+      "recommended_actions": [
+        "Verify leaf and intermediate cert chain mismatch using openssl s_client",
+        "Publish dual-root trust bundle with old and new intermediate CAs",
+        "Rolling restart stale sidecar proxies to reload merged SDS trust store",
+        "Add Prometheus alerting for certificate expiry and trust-bundle drift"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": "lrn-9e9b6782",
+      "artifact_id": "art-inc-105",
+      "explanation_60s": "[Meko Mode \u2014 Cold Start Distillation] TriageAgent pulled only the top-1 relevant runbook excerpt via Meko hybrid search (skipping 7 unrelated runbooks). InvestigatorAgent confirmed root cause, ResolverAgent saved `art-inc-105`, and AuditorAgent distilled verified learning `lrn-9e9b6782` for future rounds \u2014 consuming only 848 tokens ($0.0051) at quality 0.98.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "gRPC inter-service calls failing with CERTIFICATE_VERIFY_FAILED after CA rotation TLS error: 268435581 CERTIFICATE_VERIFY_FAILED | unknown authority mtls tls x509 envoy certificate",
+          "retrieved_ids": [
+            "lrn-2727dfa8"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-2727dfa8 via Meko hybrid search.",
+          "prompt_tokens": 126,
+          "completion_tokens": 42,
+          "total_tokens": 168,
+          "latency_ms": 158.39,
+          "decision_rationale": "Classified INC-105 into cluster `tls-mtls-chain-expiry` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-7597ddca90"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_hybrid_runbook_diagnosis",
+          "query": "tls-mtls-chain-expiry TLS error: 268435581 CERTIFICATE_VERIFY_FAILED | unknown authority",
+          "retrieved_ids": [
+            "kb-cdn-cache-06",
+            "mem-7597ddca90"
+          ],
+          "retrieved_summary": "Diagnosed from compact runbook slice + 2 shared memory hits.",
+          "prompt_tokens": 193,
+          "completion_tokens": 54,
+          "total_tokens": 247,
+          "latency_ms": 171.52,
+          "decision_rationale": "Derived root cause from compact runbook excerpt without full-history replay.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "tls-mtls-chain-expiry",
+          "retrieved_ids": [
+            "kb-cdn-cache-06",
+            "mem-7597ddca90"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 140,
+          "completion_tokens": 82,
+          "total_tokens": 222,
+          "latency_ms": 197.0,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-105.",
+          "written_ids": [
+            "art-inc-105"
+          ],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-105",
+          "retrieved_ids": [],
+          "retrieved_summary": "Wrote reusable learning lrn-9e9b6782 to shared datapack.",
+          "prompt_tokens": 175,
+          "completion_tokens": 36,
+          "total_tokens": 211,
+          "latency_ms": 146.03,
+          "decision_rationale": "Audit PASS for INC-105: quality=0.98. Distilled new shared learning lrn-9e9b6782 into datapack `memogrid-enterprise-ops`.",
+          "written_ids": [
+            "lrn-9e9b6782",
+            "mem-7ad0e711d5"
+          ],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-201",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-201",
+      "task_title": "Inventory YugabyteDB cluster experiencing leader step-downs in ap-south-1",
+      "cluster": "yb-tserver-raft-lag",
+      "mode": "meko",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:13Z",
+      "completed_at": "2026-12-05T09:53:14Z",
+      "total_prompt_tokens": 669,
+      "total_completion_tokens": 204,
+      "total_tokens": 873,
+      "estimated_cost_usd": 0.005067,
+      "total_latency_ms": 667.61,
+      "quality_score": 0.99,
+      "root_cause_identified": "RocksDB SST compaction backpressure saturating NVMe IOPS causing Raft leader lease timeouts",
+      "recommended_actions": [
+        "Inspect yb-tserver /metrics for rocksdb_num_files_at_level0 and NVMe queue depth",
+        "Throttle rocksdb_max_background_compactions via yb-ts-cli",
+        "Rebalance tablet leaders away from saturated AZ using yb-admin set_preferred_zones",
+        "Upgrade storage IOPS tier or tune tablet splitting threshold"
+      ],
+      "reused_learning_ids": [
+        "lrn-da071730"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-201",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-da071730` (originally solved in INC-101). ResolverAgent produced a 4-step plan (`art-inc-201`) and AuditorAgent verified quality 0.99 in just 873 total tokens ($0.0051).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Inventory YugabyteDB cluster experiencing leader step-downs in ap-south-1 RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=39GB yugabytedb raft compaction tserver ap-south",
+          "retrieved_ids": [
+            "lrn-da071730"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-da071730 via Meko hybrid search.",
+          "prompt_tokens": 131,
+          "completion_tokens": 42,
+          "total_tokens": 173,
+          "latency_ms": 162.37,
+          "decision_rationale": "Classified INC-201 into cluster `yb-tserver-raft-lag` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-56bd14d386"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "yb-tserver-raft-lag RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=39GB",
+          "retrieved_ids": [
+            "lrn-da071730",
+            "mem-56bd14d386"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-da071730 (originally solved in INC-101).",
+          "prompt_tokens": 218,
+          "completion_tokens": 47,
+          "total_tokens": 265,
+          "latency_ms": 165.39,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-da071730.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "yb-tserver-raft-lag",
+          "retrieved_ids": [
+            "lrn-da071730",
+            "mem-56bd14d386"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 143,
+          "completion_tokens": 92,
+          "total_tokens": 235,
+          "latency_ms": 208.66,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-201.",
+          "written_ids": [
+            "art-inc-201"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-201",
+          "retrieved_ids": [
+            "lrn-da071730"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-da071730) and logged audit trail.",
+          "prompt_tokens": 177,
+          "completion_tokens": 23,
+          "total_tokens": 200,
+          "latency_ms": 131.19,
+          "decision_rationale": "Audit PASS for INC-201: quality=0.99. Confirmed reuse of lrn-da071730.",
+          "written_ids": [
+            "mem-03024cf42a"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-202",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-202",
+      "task_title": "Mobile BFF returning 401 Unauthorized spike following Okta signing key rollover",
+      "cluster": "oauth-jwks-rotation",
+      "mode": "meko",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:14Z",
+      "completed_at": "2026-12-05T09:53:14Z",
+      "total_prompt_tokens": 629,
+      "total_completion_tokens": 193,
+      "total_tokens": 822,
+      "estimated_cost_usd": 0.004782,
+      "total_latency_ms": 641.36,
+      "quality_score": 0.99,
+      "root_cause_identified": "Stale in-memory JWKS cache on API Gateway pods missing newly rotated IdP signing kid",
+      "recommended_actions": [
+        "Verify new kid is live at IdP .well-known/jwks.json",
+        "Trigger immediate JWKS cache invalidation on gateway pods",
+        "Enable unknown-kid eager refetch with rate-limit guard",
+        "Enforce 24h dual-key overlap window in IdP rotation policy"
+      ],
+      "reused_learning_ids": [
+        "lrn-d644ad73"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-202",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-d644ad73` (originally solved in INC-102). ResolverAgent produced a 4-step plan (`art-inc-202`) and AuditorAgent verified quality 0.99 in just 822 total tokens ($0.0048).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Mobile BFF returning 401 Unauthorized spike following Okta signing key rollover JWKS key lookup miss kid='ec-2026-dec' | HTTP 401 spike oauth2 jwks jwt 401 mobile-bff",
+          "retrieved_ids": [
+            "lrn-d644ad73"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-d644ad73 via Meko hybrid search.",
+          "prompt_tokens": 125,
+          "completion_tokens": 40,
+          "total_tokens": 165,
+          "latency_ms": 150.89,
+          "decision_rationale": "Classified INC-202 into cluster `oauth-jwks-rotation` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-36841d1dc9"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "oauth-jwks-rotation JWKS key lookup miss kid='ec-2026-dec' | HTTP 401 spike",
+          "retrieved_ids": [
+            "lrn-d644ad73",
+            "mem-36841d1dc9"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-d644ad73 (originally solved in INC-102).",
+          "prompt_tokens": 202,
+          "completion_tokens": 48,
+          "total_tokens": 250,
+          "latency_ms": 163.12,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-d644ad73.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "oauth-jwks-rotation",
+          "retrieved_ids": [
+            "lrn-d644ad73",
+            "mem-36841d1dc9"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 135,
+          "completion_tokens": 82,
+          "total_tokens": 217,
+          "latency_ms": 196.72,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-202.",
+          "written_ids": [
+            "art-inc-202"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-202",
+          "retrieved_ids": [
+            "lrn-d644ad73"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-d644ad73) and logged audit trail.",
+          "prompt_tokens": 167,
+          "completion_tokens": 23,
+          "total_tokens": 190,
+          "latency_ms": 130.63,
+          "decision_rationale": "Audit PASS for INC-202: quality=0.99. Confirmed reuse of lrn-d644ad73.",
+          "written_ids": [
+            "mem-9ba9900ab9"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-203",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-203",
+      "task_title": "Notification Kafka consumers flapping with duplicate email/SMS alerts",
+      "cluster": "kafka-rebalance-storm",
+      "mode": "meko",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:14Z",
+      "completed_at": "2026-12-05T09:53:14Z",
+      "total_prompt_tokens": 648,
+      "total_completion_tokens": 198,
+      "total_tokens": 846,
+      "estimated_cost_usd": 0.004914,
+      "total_latency_ms": 647.78,
+      "quality_score": 0.99,
+      "root_cause_identified": "Slow synchronous webhook HTTP handlers exceeding max.poll.interval.ms causing Kafka rebalance storms and duplicate deliveries",
+      "recommended_actions": [
+        "Switch partition assignor to CooperativeStickyAssignor",
+        "Lower max.poll.records to 100 and raise max.poll.interval.ms to 600000ms",
+        "Enforce event_id idempotency key constraint in webhook sink",
+        "Offload blocking webhook HTTP calls to async worker queue"
+      ],
+      "reused_learning_ids": [
+        "lrn-2727dfa8"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-203",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-2727dfa8` (originally solved in INC-103). ResolverAgent produced a 4-step plan (`art-inc-203`) and AuditorAgent verified quality 0.99 in just 846 total tokens ($0.0049).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Notification Kafka consumers flapping with duplicate email/SMS alerts CommitFailedException: member revoked | max.poll.interval.ms exceeded kafka rebalance consumer idempotency notifications",
+          "retrieved_ids": [
+            "lrn-2727dfa8"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-2727dfa8 via Meko hybrid search.",
+          "prompt_tokens": 127,
+          "completion_tokens": 40,
+          "total_tokens": 167,
+          "latency_ms": 151.32,
+          "decision_rationale": "Classified INC-203 into cluster `kafka-rebalance-storm` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-1e43966123"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "kafka-rebalance-storm CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+          "retrieved_ids": [
+            "lrn-2727dfa8",
+            "mem-1e43966123"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-2727dfa8 (originally solved in INC-103).",
+          "prompt_tokens": 210,
+          "completion_tokens": 55,
+          "total_tokens": 265,
+          "latency_ms": 170.91,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-2727dfa8.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "kafka-rebalance-storm",
+          "retrieved_ids": [
+            "lrn-2727dfa8",
+            "mem-1e43966123"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 139,
+          "completion_tokens": 80,
+          "total_tokens": 219,
+          "latency_ms": 194.64,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-203.",
+          "written_ids": [
+            "art-inc-203"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-203",
+          "retrieved_ids": [
+            "lrn-2727dfa8"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-2727dfa8) and logged audit trail.",
+          "prompt_tokens": 172,
+          "completion_tokens": 23,
+          "total_tokens": 195,
+          "latency_ms": 130.91,
+          "decision_rationale": "Audit PASS for INC-203: quality=0.99. Confirmed reuse of lrn-2727dfa8.",
+          "written_ids": [
+            "mem-b8b6ae22f7"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-204",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-204",
+      "task_title": "Subscription renewal service hitting PgBouncer pool timeout during tax API calls",
+      "cluster": "pg-pool-exhaustion",
+      "mode": "meko",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:14Z",
+      "completed_at": "2026-12-05T09:53:15Z",
+      "total_prompt_tokens": 658,
+      "total_completion_tokens": 203,
+      "total_tokens": 861,
+      "estimated_cost_usd": 0.005019,
+      "total_latency_ms": 652.42,
+      "quality_score": 0.99,
+      "root_cause_identified": "Leaked ORM transactions left idle in transaction during external HTTP calls exhausting PgBouncer connection pool",
+      "recommended_actions": [
+        "Terminate leaked idle-in-transaction sessions via pg_terminate_backend",
+        "Set idle_in_transaction_session_timeout = '30s' at DB level",
+        "Move external HTTP/RPC calls outside open SQL transaction blocks",
+        "Configure PgBouncer transaction pooling and per-service connection caps"
+      ],
+      "reused_learning_ids": [
+        "lrn-c0995b9e"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-204",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-c0995b9e` (originally solved in INC-104). ResolverAgent produced a 4-step plan (`art-inc-204`) and AuditorAgent verified quality 0.99 in just 861 total tokens ($0.0050).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Subscription renewal service hitting PgBouncer pool timeout during tax API calls PoolTimeoutError: connection pool exhausted | idle in transaction > 60s postgres ysql pgbouncer pool idle-in-transaction",
+          "retrieved_ids": [
+            "lrn-c0995b9e"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-c0995b9e via Meko hybrid search.",
+          "prompt_tokens": 125,
+          "completion_tokens": 41,
+          "total_tokens": 166,
+          "latency_ms": 151.08,
+          "decision_rationale": "Classified INC-204 into cluster `pg-pool-exhaustion` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-2b1c94c722"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "pg-pool-exhaustion PoolTimeoutError: connection pool exhausted | idle in transaction > 60s",
+          "retrieved_ids": [
+            "lrn-c0995b9e",
+            "mem-2b1c94c722"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-c0995b9e (originally solved in INC-104).",
+          "prompt_tokens": 212,
+          "completion_tokens": 51,
+          "total_tokens": 263,
+          "latency_ms": 166.03,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-c0995b9e.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "pg-pool-exhaustion",
+          "retrieved_ids": [
+            "lrn-c0995b9e",
+            "mem-2b1c94c722"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 144,
+          "completion_tokens": 88,
+          "total_tokens": 232,
+          "latency_ms": 204.12,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-204.",
+          "written_ids": [
+            "art-inc-204"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-204",
+          "retrieved_ids": [
+            "lrn-c0995b9e"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-c0995b9e) and logged audit trail.",
+          "prompt_tokens": 177,
+          "completion_tokens": 23,
+          "total_tokens": 200,
+          "latency_ms": 131.19,
+          "decision_rationale": "Audit PASS for INC-204: quality=0.99. Confirmed reuse of lrn-c0995b9e.",
+          "written_ids": [
+            "mem-0de840a4c4"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-205",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-205",
+      "task_title": "Fraud scoring sidecars rejecting checkout calls with x509 unknown authority",
+      "cluster": "tls-mtls-chain-expiry",
+      "mode": "meko",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:15Z",
+      "completed_at": "2026-12-05T09:53:15Z",
+      "total_prompt_tokens": 626,
+      "total_completion_tokens": 196,
+      "total_tokens": 822,
+      "estimated_cost_usd": 0.004818,
+      "total_latency_ms": 643.39,
+      "quality_score": 0.99,
+      "root_cause_identified": "Intermediate mTLS CA rotation did not propagate dual-root trust bundle to older Envoy sidecars",
+      "recommended_actions": [
+        "Verify leaf and intermediate cert chain mismatch using openssl s_client",
+        "Publish dual-root trust bundle with old and new intermediate CAs",
+        "Rolling restart stale sidecar proxies to reload merged SDS trust store",
+        "Add Prometheus alerting for certificate expiry and trust-bundle drift"
+      ],
+      "reused_learning_ids": [
+        "lrn-9e9b6782"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-205",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-9e9b6782` (originally solved in INC-105). ResolverAgent produced a 4-step plan (`art-inc-205`) and AuditorAgent verified quality 0.99 in just 822 total tokens ($0.0048).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Fraud scoring sidecars rejecting checkout calls with x509 unknown authority x509: certificate signed by unknown authority | CERTIFICATE_VERIFY_FAILED mtls tls x509 envoy fraud",
+          "retrieved_ids": [
+            "lrn-9e9b6782"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-9e9b6782 via Meko hybrid search.",
+          "prompt_tokens": 120,
+          "completion_tokens": 42,
+          "total_tokens": 162,
+          "latency_ms": 152.25,
+          "decision_rationale": "Classified INC-205 into cluster `tls-mtls-chain-expiry` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-02e81778f9"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "tls-mtls-chain-expiry x509: certificate signed by unknown authority | CERTIFICATE_VERIFY_FAILED",
+          "retrieved_ids": [
+            "lrn-9e9b6782",
+            "mem-02e81778f9"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-9e9b6782 (originally solved in INC-105).",
+          "prompt_tokens": 201,
+          "completion_tokens": 49,
+          "total_tokens": 250,
+          "latency_ms": 163.62,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-9e9b6782.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "tls-mtls-chain-expiry",
+          "retrieved_ids": [
+            "lrn-9e9b6782",
+            "mem-02e81778f9"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 135,
+          "completion_tokens": 82,
+          "total_tokens": 217,
+          "latency_ms": 196.72,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-205.",
+          "written_ids": [
+            "art-inc-205"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-205",
+          "retrieved_ids": [
+            "lrn-9e9b6782"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-9e9b6782) and logged audit trail.",
+          "prompt_tokens": 170,
+          "completion_tokens": 23,
+          "total_tokens": 193,
+          "latency_ms": 130.8,
+          "decision_rationale": "Audit PASS for INC-205: quality=0.99. Confirmed reuse of lrn-9e9b6782.",
+          "written_ids": [
+            "mem-06290ac3f7"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-301",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-301",
+      "task_title": "Analytics YugabyteDB write stall in eu-central-1 during nightly ETL",
+      "cluster": "yb-tserver-raft-lag",
+      "mode": "meko",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:15Z",
+      "completed_at": "2026-12-05T09:53:15Z",
+      "total_prompt_tokens": 668,
+      "total_completion_tokens": 204,
+      "total_tokens": 872,
+      "estimated_cost_usd": 0.005064,
+      "total_latency_ms": 656.22,
+      "quality_score": 0.99,
+      "root_cause_identified": "RocksDB SST compaction backpressure saturating NVMe IOPS causing Raft leader lease timeouts",
+      "recommended_actions": [
+        "Inspect yb-tserver /metrics for rocksdb_num_files_at_level0 and NVMe queue depth",
+        "Throttle rocksdb_max_background_compactions via yb-ts-cli",
+        "Rebalance tablet leaders away from saturated AZ using yb-admin set_preferred_zones",
+        "Upgrade storage IOPS tier or tune tablet splitting threshold"
+      ],
+      "reused_learning_ids": [
+        "lrn-da071730"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-301",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-da071730` (originally solved in INC-101). ResolverAgent produced a 4-step plan (`art-inc-301`) and AuditorAgent verified quality 0.99 in just 872 total tokens ($0.0051).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Analytics YugabyteDB write stall in eu-central-1 during nightly ETL RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=52GB yugabytedb raft compaction etl eu-central",
+          "retrieved_ids": [
+            "lrn-da071730"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-da071730 via Meko hybrid search.",
+          "prompt_tokens": 129,
+          "completion_tokens": 42,
+          "total_tokens": 171,
+          "latency_ms": 153.76,
+          "decision_rationale": "Classified INC-301 into cluster `yb-tserver-raft-lag` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-dde9b70664"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "yb-tserver-raft-lag RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=52GB",
+          "retrieved_ids": [
+            "lrn-da071730",
+            "mem-dde9b70664"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-da071730 (originally solved in INC-101).",
+          "prompt_tokens": 219,
+          "completion_tokens": 47,
+          "total_tokens": 266,
+          "latency_ms": 162.61,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-da071730.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "yb-tserver-raft-lag",
+          "retrieved_ids": [
+            "lrn-da071730",
+            "mem-dde9b70664"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 143,
+          "completion_tokens": 92,
+          "total_tokens": 235,
+          "latency_ms": 208.66,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-301.",
+          "written_ids": [
+            "art-inc-301"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-301",
+          "retrieved_ids": [
+            "lrn-da071730"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-da071730) and logged audit trail.",
+          "prompt_tokens": 177,
+          "completion_tokens": 23,
+          "total_tokens": 200,
+          "latency_ms": 131.19,
+          "decision_rationale": "Audit PASS for INC-301: quality=0.99. Confirmed reuse of lrn-da071730.",
+          "written_ids": [
+            "mem-daef421042"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-302",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-302",
+      "task_title": "Partner GraphQL Gateway failing auth with unknown kid after emergency key roll",
+      "cluster": "oauth-jwks-rotation",
+      "mode": "meko",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:15Z",
+      "completed_at": "2026-12-05T09:53:16Z",
+      "total_prompt_tokens": 621,
+      "total_completion_tokens": 191,
+      "total_tokens": 812,
+      "estimated_cost_usd": 0.004728,
+      "total_latency_ms": 638.29,
+      "quality_score": 0.99,
+      "root_cause_identified": "Stale in-memory JWKS cache on API Gateway pods missing newly rotated IdP signing kid",
+      "recommended_actions": [
+        "Verify new kid is live at IdP .well-known/jwks.json",
+        "Trigger immediate JWKS cache invalidation on gateway pods",
+        "Enable unknown-kid eager refetch with rate-limit guard",
+        "Enforce 24h dual-key overlap window in IdP rotation policy"
+      ],
+      "reused_learning_ids": [
+        "lrn-d644ad73"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-302",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-d644ad73` (originally solved in INC-102). ResolverAgent produced a 4-step plan (`art-inc-302`) and AuditorAgent verified quality 0.99 in just 812 total tokens ($0.0047).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Partner GraphQL Gateway failing auth with unknown kid after emergency key roll JWTVerificationError: unknown kid='rsa-emerg-09' | HTTP 401 oauth2 jwks jwt 401 graphql",
+          "retrieved_ids": [
+            "lrn-d644ad73"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-d644ad73 via Meko hybrid search.",
+          "prompt_tokens": 124,
+          "completion_tokens": 40,
+          "total_tokens": 164,
+          "latency_ms": 151.27,
+          "decision_rationale": "Classified INC-302 into cluster `oauth-jwks-rotation` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-811f7184ee"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "oauth-jwks-rotation JWTVerificationError: unknown kid='rsa-emerg-09' | HTTP 401",
+          "retrieved_ids": [
+            "lrn-d644ad73",
+            "mem-811f7184ee"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-d644ad73 (originally solved in INC-102).",
+          "prompt_tokens": 200,
+          "completion_tokens": 48,
+          "total_tokens": 248,
+          "latency_ms": 162.23,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-d644ad73.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "oauth-jwks-rotation",
+          "retrieved_ids": [
+            "lrn-d644ad73",
+            "mem-811f7184ee"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 132,
+          "completion_tokens": 80,
+          "total_tokens": 212,
+          "latency_ms": 194.26,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-302.",
+          "written_ids": [
+            "art-inc-302"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-302",
+          "retrieved_ids": [
+            "lrn-d644ad73"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-d644ad73) and logged audit trail.",
+          "prompt_tokens": 165,
+          "completion_tokens": 23,
+          "total_tokens": 188,
+          "latency_ms": 130.53,
+          "decision_rationale": "Audit PASS for INC-302: quality=0.99. Confirmed reuse of lrn-d644ad73.",
+          "written_ids": [
+            "mem-0e44e612e3"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-303",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-303",
+      "task_title": "Shipping label Kafka group rebalancing continuously with duplicate carrier bookings",
+      "cluster": "kafka-rebalance-storm",
+      "mode": "meko",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:16Z",
+      "completed_at": "2026-12-05T09:53:16Z",
+      "total_prompt_tokens": 651,
+      "total_completion_tokens": 199,
+      "total_tokens": 850,
+      "estimated_cost_usd": 0.004938,
+      "total_latency_ms": 649.42,
+      "quality_score": 0.99,
+      "root_cause_identified": "Slow synchronous webhook HTTP handlers exceeding max.poll.interval.ms causing Kafka rebalance storms and duplicate deliveries",
+      "recommended_actions": [
+        "Switch partition assignor to CooperativeStickyAssignor",
+        "Lower max.poll.records to 100 and raise max.poll.interval.ms to 600000ms",
+        "Enforce event_id idempotency key constraint in webhook sink",
+        "Offload blocking webhook HTTP calls to async worker queue"
+      ],
+      "reused_learning_ids": [
+        "lrn-2727dfa8"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-303",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-2727dfa8` (originally solved in INC-103). ResolverAgent produced a 4-step plan (`art-inc-303`) and AuditorAgent verified quality 0.99 in just 850 total tokens ($0.0049).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Shipping label Kafka group rebalancing continuously with duplicate carrier bookings CommitFailedException: member revoked | max.poll.interval.ms exceeded kafka rebalance consumer idempotency shipping",
+          "retrieved_ids": [
+            "lrn-2727dfa8"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-2727dfa8 via Meko hybrid search.",
+          "prompt_tokens": 128,
+          "completion_tokens": 40,
+          "total_tokens": 168,
+          "latency_ms": 151.45,
+          "decision_rationale": "Classified INC-303 into cluster `kafka-rebalance-storm` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-6ee04ddd18"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "kafka-rebalance-storm CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+          "retrieved_ids": [
+            "lrn-2727dfa8",
+            "mem-1e43966123"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-2727dfa8 (originally solved in INC-103).",
+          "prompt_tokens": 211,
+          "completion_tokens": 55,
+          "total_tokens": 266,
+          "latency_ms": 171.21,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-2727dfa8.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "kafka-rebalance-storm",
+          "retrieved_ids": [
+            "lrn-2727dfa8",
+            "mem-1e43966123"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 140,
+          "completion_tokens": 81,
+          "total_tokens": 221,
+          "latency_ms": 195.85,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-303.",
+          "written_ids": [
+            "art-inc-303"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-303",
+          "retrieved_ids": [
+            "lrn-2727dfa8"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-2727dfa8) and logged audit trail.",
+          "prompt_tokens": 172,
+          "completion_tokens": 23,
+          "total_tokens": 195,
+          "latency_ms": 130.91,
+          "decision_rationale": "Audit PASS for INC-303: quality=0.99. Confirmed reuse of lrn-2727dfa8.",
+          "written_ids": [
+            "mem-d28e26fede"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-304",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-304",
+      "task_title": "Payouts API saturating YSQL PgBouncer pool with idle-in-transaction sessions",
+      "cluster": "pg-pool-exhaustion",
+      "mode": "meko",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:16Z",
+      "completed_at": "2026-12-05T09:53:16Z",
+      "total_prompt_tokens": 657,
+      "total_completion_tokens": 202,
+      "total_tokens": 859,
+      "estimated_cost_usd": 0.005001,
+      "total_latency_ms": 657.23,
+      "quality_score": 0.99,
+      "root_cause_identified": "Leaked ORM transactions left idle in transaction during external HTTP calls exhausting PgBouncer connection pool",
+      "recommended_actions": [
+        "Terminate leaked idle-in-transaction sessions via pg_terminate_backend",
+        "Set idle_in_transaction_session_timeout = '30s' at DB level",
+        "Move external HTTP/RPC calls outside open SQL transaction blocks",
+        "Configure PgBouncer transaction pooling and per-service connection caps"
+      ],
+      "reused_learning_ids": [
+        "lrn-c0995b9e"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-304",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-c0995b9e` (originally solved in INC-104). ResolverAgent produced a 4-step plan (`art-inc-304`) and AuditorAgent verified quality 0.99 in just 859 total tokens ($0.0050).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Payouts API saturating YSQL PgBouncer pool with idle-in-transaction sessions PoolTimeoutError: connection pool exhausted | 95% idle in transaction postgres ysql pgbouncer pool payouts",
+          "retrieved_ids": [
+            "lrn-c0995b9e"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-c0995b9e via Meko hybrid search.",
+          "prompt_tokens": 127,
+          "completion_tokens": 41,
+          "total_tokens": 168,
+          "latency_ms": 152.54,
+          "decision_rationale": "Classified INC-304 into cluster `pg-pool-exhaustion` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-e8cc1ff005"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "pg-pool-exhaustion PoolTimeoutError: connection pool exhausted | 95% idle in transaction",
+          "retrieved_ids": [
+            "lrn-c0995b9e",
+            "mem-e8cc1ff005"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-c0995b9e (originally solved in INC-104).",
+          "prompt_tokens": 211,
+          "completion_tokens": 51,
+          "total_tokens": 262,
+          "latency_ms": 170.65,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-c0995b9e.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "pg-pool-exhaustion",
+          "retrieved_ids": [
+            "lrn-c0995b9e",
+            "mem-e8cc1ff005"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 143,
+          "completion_tokens": 87,
+          "total_tokens": 230,
+          "latency_ms": 202.91,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-304.",
+          "written_ids": [
+            "art-inc-304"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-304",
+          "retrieved_ids": [
+            "lrn-c0995b9e"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-c0995b9e) and logged audit trail.",
+          "prompt_tokens": 176,
+          "completion_tokens": 23,
+          "total_tokens": 199,
+          "latency_ms": 131.13,
+          "decision_rationale": "Audit PASS for INC-304: quality=0.99. Confirmed reuse of lrn-c0995b9e.",
+          "written_ids": [
+            "mem-a8e65d8ca0"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-meko-inc-305",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-305",
+      "task_title": "Reporting mesh mTLS failures after regional intermediate CA rollover",
+      "cluster": "tls-mtls-chain-expiry",
+      "mode": "meko",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:16Z",
+      "completed_at": "2026-12-05T09:53:17Z",
+      "total_prompt_tokens": 626,
+      "total_completion_tokens": 196,
+      "total_tokens": 822,
+      "estimated_cost_usd": 0.004818,
+      "total_latency_ms": 643.58,
+      "quality_score": 0.99,
+      "root_cause_identified": "Intermediate mTLS CA rotation did not propagate dual-root trust bundle to older Envoy sidecars",
+      "recommended_actions": [
+        "Verify leaf and intermediate cert chain mismatch using openssl s_client",
+        "Publish dual-root trust bundle with old and new intermediate CAs",
+        "Rolling restart stale sidecar proxies to reload merged SDS trust store",
+        "Add Prometheus alerting for certificate expiry and trust-bundle drift"
+      ],
+      "reused_learning_ids": [
+        "lrn-9e9b6782"
+      ],
+      "created_learning_id": null,
+      "artifact_id": "art-inc-305",
+      "explanation_60s": "[Meko Mode \u2014 Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack `memogrid-enterprise-ops` and immediately matched verified learning `lrn-9e9b6782` (originally solved in INC-105). ResolverAgent produced a 4-step plan (`art-inc-305`) and AuditorAgent verified quality 0.99 in just 822 total tokens ($0.0048).",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "meko_context_search_triage",
+          "query": "Reporting mesh mTLS failures after regional intermediate CA rollover TLS error: 268435581 CERTIFICATE_VERIFY_FAILED | CA rollover mtls tls x509 envoy reporting",
+          "retrieved_ids": [
+            "lrn-9e9b6782"
+          ],
+          "retrieved_summary": "Hit verified learning lrn-9e9b6782 via Meko hybrid search.",
+          "prompt_tokens": 118,
+          "completion_tokens": 42,
+          "total_tokens": 160,
+          "latency_ms": 152.27,
+          "decision_rationale": "Classified INC-305 into cluster `tls-mtls-chain-expiry` using precision Meko retrieval.",
+          "written_ids": [
+            "mem-e1a4fe9dbd"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "meko_learning_reuse_diagnosis",
+          "query": "tls-mtls-chain-expiry TLS error: 268435581 CERTIFICATE_VERIFY_FAILED | CA rollover",
+          "retrieved_ids": [
+            "lrn-9e9b6782",
+            "mem-e1a4fe9dbd"
+          ],
+          "retrieved_summary": "Reused verified learning lrn-9e9b6782 (originally solved in INC-105).",
+          "prompt_tokens": 203,
+          "completion_tokens": 49,
+          "total_tokens": 252,
+          "latency_ms": 163.79,
+          "decision_rationale": "Matched recurring root cause directly via learning lrn-9e9b6782.",
+          "written_ids": [],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "meko_compact_resolution_and_artifact",
+          "query": "tls-mtls-chain-expiry",
+          "retrieved_ids": [
+            "lrn-9e9b6782",
+            "mem-e1a4fe9dbd"
+          ],
+          "retrieved_summary": "Synthesized remediation from compact diagnosis & saved versioned artifact.",
+          "prompt_tokens": 135,
+          "completion_tokens": 82,
+          "total_tokens": 217,
+          "latency_ms": 196.72,
+          "decision_rationale": "Produced 4-step remediation plan and persisted artifact art-inc-305.",
+          "written_ids": [
+            "art-inc-305"
+          ],
+          "cache_or_learning_hit": true
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "meko_audit_and_learning_writeback",
+          "query": "INC-305",
+          "retrieved_ids": [
+            "lrn-9e9b6782"
+          ],
+          "retrieved_summary": "Validated learning reuse (lrn-9e9b6782) and logged audit trail.",
+          "prompt_tokens": 170,
+          "completion_tokens": 23,
+          "total_tokens": 193,
+          "latency_ms": 130.8,
+          "decision_rationale": "Audit PASS for INC-305: quality=0.99. Confirmed reuse of lrn-9e9b6782.",
+          "written_ids": [
+            "mem-35991739a0"
+          ],
+          "cache_or_learning_hit": true
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-101",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-101",
+      "task_title": "Ledger YugabyteDB p99 write latency spiked to 2.4s in us-east-1",
+      "cluster": "yb-tserver-raft-lag",
+      "mode": "baseline",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:10Z",
+      "completed_at": "2026-12-05T09:53:10Z",
+      "total_prompt_tokens": 5939,
+      "total_completion_tokens": 254,
+      "total_tokens": 6193,
+      "estimated_cost_usd": 0.021627,
+      "total_latency_ms": 998.74,
+      "quality_score": 0.98,
+      "root_cause_identified": "RocksDB SST compaction backpressure saturating NVMe IOPS causing Raft leader lease timeouts",
+      "recommended_actions": [
+        "Inspect yb-tserver /metrics for rocksdb_num_files_at_level0 and NVMe queue depth",
+        "Throttle rocksdb_max_background_compactions via yb-ts-cli",
+        "Rebalance tablet leaders away from saturated AZ using yb-admin set_preferred_zones",
+        "Upgrade storage IOPS tier or tune tablet splitting threshold"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 0 prior transcripts, consuming 6,193 tokens ($0.0216) to reach quality 0.98 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Ledger YugabyteDB p99 write latency spiked to 2.4s in us-east-1 RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=44GB",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 0 prior transcripts.",
+          "prompt_tokens": 1877,
+          "completion_tokens": 74,
+          "total_tokens": 1951,
+          "latency_ms": 283.34,
+          "decision_rationale": "Matched incident INC-101 to cluster yb-tserver-raft-lag via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=44GB",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 1839,
+          "completion_tokens": 62,
+          "total_tokens": 1901,
+          "latency_ms": 267.44,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "yb-tserver-raft-lag",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 1831,
+          "completion_tokens": 86,
+          "total_tokens": 1917,
+          "latency_ms": 294.6,
+          "decision_rationale": "Generated 4 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-101",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 392,
+          "completion_tokens": 32,
+          "total_tokens": 424,
+          "latency_ms": 153.36,
+          "decision_rationale": "Scored resolution at 0.98; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-102",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-102",
+      "task_title": "API Gateway returning 14% HTTP 401 errors after IdP key rotation",
+      "cluster": "oauth-jwks-rotation",
+      "mode": "baseline",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:10Z",
+      "completed_at": "2026-12-05T09:53:10Z",
+      "total_prompt_tokens": 6853,
+      "total_completion_tokens": 248,
+      "total_tokens": 7101,
+      "estimated_cost_usd": 0.024279,
+      "total_latency_ms": 1042.12,
+      "quality_score": 0.9773,
+      "root_cause_identified": "Stale in-memory JWKS cache on API Gateway pods missing newly rotated IdP signing kid",
+      "recommended_actions": [
+        "Verify new kid is live at IdP .well-known/jwks.json",
+        "Trigger immediate JWKS cache invalidation on gateway pods",
+        "Enable unknown-kid eager refetch with rate-limit guard",
+        "Enforce 24h dual-key overlap window in IdP rotation policy"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 1 prior transcripts, consuming 7,101 tokens ($0.0243) to reach quality 0.98 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "API Gateway returning 14% HTTP 401 errors after IdP key rotation JWTVerificationError: unknown kid='rsa-2026-q4' | HTTP 401 burst",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 1 prior transcripts.",
+          "prompt_tokens": 2180,
+          "completion_tokens": 74,
+          "total_tokens": 2254,
+          "latency_ms": 300.0,
+          "decision_rationale": "Matched incident INC-102 to cluster oauth-jwks-rotation via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "JWTVerificationError: unknown kid='rsa-2026-q4' | HTTP 401 burst",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 2151,
+          "completion_tokens": 65,
+          "total_tokens": 2216,
+          "latency_ms": 288.06,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "oauth-jwks-rotation",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 2158,
+          "completion_tokens": 77,
+          "total_tokens": 2235,
+          "latency_ms": 302.24,
+          "decision_rationale": "Generated 4 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-102",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 364,
+          "completion_tokens": 32,
+          "total_tokens": 396,
+          "latency_ms": 151.82,
+          "decision_rationale": "Scored resolution at 0.98; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-103",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-103",
+      "task_title": "Payments Kafka consumer group stuck in rebalance loop with duplicate webhooks",
+      "cluster": "kafka-rebalance-storm",
+      "mode": "baseline",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:10Z",
+      "completed_at": "2026-12-05T09:53:10Z",
+      "total_prompt_tokens": 7748,
+      "total_completion_tokens": 243,
+      "total_tokens": 7991,
+      "estimated_cost_usd": 0.026889,
+      "total_latency_ms": 1085.59,
+      "quality_score": 0.9722,
+      "root_cause_identified": "Slow synchronous webhook HTTP handlers exceeding max.poll.interval.ms causing Kafka rebalance storms and duplicate deliveries",
+      "recommended_actions": [
+        "Switch partition assignor to CooperativeStickyAssignor",
+        "Lower max.poll.records to 100 and raise max.poll.interval.ms to 600000ms",
+        "Enforce event_id idempotency key constraint in webhook sink",
+        "Offload blocking webhook HTTP calls to async worker queue"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 2 prior transcripts, consuming 7,991 tokens ($0.0269) to reach quality 0.97 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Payments Kafka consumer group stuck in rebalance loop with duplicate webhooks CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 2 prior transcripts.",
+          "prompt_tokens": 2479,
+          "completion_tokens": 68,
+          "total_tokens": 2547,
+          "latency_ms": 309.54,
+          "decision_rationale": "Matched incident INC-103 to cluster kafka-rebalance-storm via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 2453,
+          "completion_tokens": 68,
+          "total_tokens": 2521,
+          "latency_ms": 308.12,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "kafka-rebalance-storm",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 2468,
+          "completion_tokens": 75,
+          "total_tokens": 2543,
+          "latency_ms": 316.99,
+          "decision_rationale": "Generated 4 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-103",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 348,
+          "completion_tokens": 32,
+          "total_tokens": 380,
+          "latency_ms": 150.94,
+          "decision_rationale": "Scored resolution at 0.97; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-104",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-104",
+      "task_title": "Checkout API throwing PoolTimeoutError despite low CPU on YSQL primary",
+      "cluster": "pg-pool-exhaustion",
+      "mode": "baseline",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:10Z",
+      "completed_at": "2026-12-05T09:53:10Z",
+      "total_prompt_tokens": 8641,
+      "total_completion_tokens": 245,
+      "total_tokens": 8886,
+      "estimated_cost_usd": 0.029598,
+      "total_latency_ms": 1137.0,
+      "quality_score": 0.9673,
+      "root_cause_identified": "Leaked ORM transactions left idle in transaction during external HTTP calls exhausting PgBouncer connection pool",
+      "recommended_actions": [
+        "Terminate leaked idle-in-transaction sessions via pg_terminate_backend",
+        "Set idle_in_transaction_session_timeout = '30s' at DB level",
+        "Move external HTTP/RPC calls outside open SQL transaction blocks",
+        "Configure PgBouncer transaction pooling and per-service connection caps"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 3 prior transcripts, consuming 8,886 tokens ($0.0296) to reach quality 0.97 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Checkout API throwing PoolTimeoutError despite low CPU on YSQL primary PoolTimeoutError: connection pool exhausted | 92% idle in transaction",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 3 prior transcripts.",
+          "prompt_tokens": 2779,
+          "completion_tokens": 68,
+          "total_tokens": 2847,
+          "latency_ms": 326.04,
+          "decision_rationale": "Matched incident INC-104 to cluster pg-pool-exhaustion via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "PoolTimeoutError: connection pool exhausted | 92% idle in transaction",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 2749,
+          "completion_tokens": 63,
+          "total_tokens": 2812,
+          "latency_ms": 318.64,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "pg-pool-exhaustion",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 2762,
+          "completion_tokens": 82,
+          "total_tokens": 2844,
+          "latency_ms": 341.21,
+          "decision_rationale": "Generated 4 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-104",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 351,
+          "completion_tokens": 32,
+          "total_tokens": 383,
+          "latency_ms": 151.11,
+          "decision_rationale": "Scored resolution at 0.97; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-105",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-105",
+      "task_title": "gRPC inter-service calls failing with CERTIFICATE_VERIFY_FAILED after CA rotation",
+      "cluster": "tls-mtls-chain-expiry",
+      "mode": "baseline",
+      "round_num": 1,
+      "started_at": "2026-12-05T09:53:10Z",
+      "completed_at": "2026-12-05T09:53:10Z",
+      "total_prompt_tokens": 9500,
+      "total_completion_tokens": 232,
+      "total_tokens": 9732,
+      "estimated_cost_usd": 0.03198,
+      "total_latency_ms": 1169.29,
+      "quality_score": 0.9624,
+      "root_cause_identified": "Intermediate mTLS CA rotation did not propagate dual-root trust bundle to older Envoy sidecars",
+      "recommended_actions": [
+        "Verify leaf and intermediate cert chain mismatch using openssl s_client",
+        "Publish dual-root trust bundle with old and new intermediate CAs",
+        "Rolling restart stale sidecar proxies to reload merged SDS trust store",
+        "Add Prometheus alerting for certificate expiry and trust-bundle drift"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 4 prior transcripts, consuming 9,732 tokens ($0.0320) to reach quality 0.96 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "gRPC inter-service calls failing with CERTIFICATE_VERIFY_FAILED after CA rotation TLS error: 268435581 CERTIFICATE_VERIFY_FAILED | unknown authority",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 4 prior transcripts.",
+          "prompt_tokens": 3073,
+          "completion_tokens": 66,
+          "total_tokens": 3139,
+          "latency_ms": 339.91,
+          "decision_rationale": "Matched incident INC-105 to cluster tls-mtls-chain-expiry via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "TLS error: 268435581 CERTIFICATE_VERIFY_FAILED | unknown authority",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 3040,
+          "completion_tokens": 58,
+          "total_tokens": 3098,
+          "latency_ms": 328.9,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "tls-mtls-chain-expiry",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 3053,
+          "completion_tokens": 76,
+          "total_tokens": 3129,
+          "latency_ms": 350.31,
+          "decision_rationale": "Generated 4 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-105",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 334,
+          "completion_tokens": 32,
+          "total_tokens": 366,
+          "latency_ms": 150.17,
+          "decision_rationale": "Scored resolution at 0.96; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-201",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-201",
+      "task_title": "Inventory YugabyteDB cluster experiencing leader step-downs in ap-south-1",
+      "cluster": "yb-tserver-raft-lag",
+      "mode": "baseline",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:10Z",
+      "completed_at": "2026-12-05T09:53:10Z",
+      "total_prompt_tokens": 10434,
+      "total_completion_tokens": 243,
+      "total_tokens": 10677,
+      "estimated_cost_usd": 0.034947,
+      "total_latency_ms": 1233.33,
+      "quality_score": 0.9574,
+      "root_cause_identified": "RocksDB SST compaction backpressure saturating NVMe IOPS causing Raft leader lease timeouts",
+      "recommended_actions": [
+        "Inspect yb-tserver /metrics for rocksdb_num_files_at_level0 and NVMe queue depth",
+        "Throttle rocksdb_max_background_compactions via yb-ts-cli",
+        "Rebalance tablet leaders away from saturated AZ using yb-admin set_preferred_zones"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 5 prior transcripts, consuming 10,677 tokens ($0.0349) to reach quality 0.96 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Inventory YugabyteDB cluster experiencing leader step-downs in ap-south-1 RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=39GB",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 5 prior transcripts.",
+          "prompt_tokens": 3379,
+          "completion_tokens": 74,
+          "total_tokens": 3453,
+          "latency_ms": 365.95,
+          "decision_rationale": "Matched incident INC-201 to cluster yb-tserver-raft-lag via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=39GB",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 3341,
+          "completion_tokens": 62,
+          "total_tokens": 3403,
+          "latency_ms": 350.06,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "yb-tserver-raft-lag",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 3350,
+          "completion_tokens": 75,
+          "total_tokens": 3425,
+          "latency_ms": 365.5,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-201",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 364,
+          "completion_tokens": 32,
+          "total_tokens": 396,
+          "latency_ms": 151.82,
+          "decision_rationale": "Scored resolution at 0.96; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-202",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-202",
+      "task_title": "Mobile BFF returning 401 Unauthorized spike following Okta signing key rollover",
+      "cluster": "oauth-jwks-rotation",
+      "mode": "baseline",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:10Z",
+      "completed_at": "2026-12-05T09:53:10Z",
+      "total_prompt_tokens": 11291,
+      "total_completion_tokens": 231,
+      "total_tokens": 11522,
+      "estimated_cost_usd": 0.037338,
+      "total_latency_ms": 1266.65,
+      "quality_score": 0.8274,
+      "root_cause_identified": "Stale in-memory JWKS cache on gateway/BFF pods missing newly rotated IdP signing kid",
+      "recommended_actions": [
+        "Verify new kid is live at IdP .well-known/jwks.json",
+        "Trigger immediate JWKS cache invalidation on gateway pods",
+        "Enable unknown-kid eager refetch with rate-limit guard"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 6 prior transcripts, consuming 11,522 tokens ($0.0373) to reach quality 0.83 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Mobile BFF returning 401 Unauthorized spike following Okta signing key rollover JWKS key lookup miss kid='ec-2026-dec' | HTTP 401 spike",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 6 prior transcripts.",
+          "prompt_tokens": 3664,
+          "completion_tokens": 72,
+          "total_tokens": 3736,
+          "latency_ms": 379.32,
+          "decision_rationale": "Matched incident INC-202 to cluster oauth-jwks-rotation via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "JWKS key lookup miss kid='ec-2026-dec' | HTTP 401 spike",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 3639,
+          "completion_tokens": 64,
+          "total_tokens": 3703,
+          "latency_ms": 368.75,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "oauth-jwks-rotation",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 3657,
+          "completion_tokens": 63,
+          "total_tokens": 3720,
+          "latency_ms": 368.58,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-202",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 331,
+          "completion_tokens": 32,
+          "total_tokens": 363,
+          "latency_ms": 150.0,
+          "decision_rationale": "Scored resolution at 0.83; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-203",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-203",
+      "task_title": "Notification Kafka consumers flapping with duplicate email/SMS alerts",
+      "cluster": "kafka-rebalance-storm",
+      "mode": "baseline",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:11Z",
+      "completed_at": "2026-12-05T09:53:11Z",
+      "total_prompt_tokens": 12132,
+      "total_completion_tokens": 231,
+      "total_tokens": 12363,
+      "estimated_cost_usd": 0.039861,
+      "total_latency_ms": 1312.9,
+      "quality_score": 0.8228,
+      "root_cause_identified": "Slow synchronous downstream calls exceeding max.poll.interval.ms causing Kafka rebalance storms and duplicate deliveries",
+      "recommended_actions": [
+        "Switch partition assignor to CooperativeStickyAssignor",
+        "Lower max.poll.records to 100 and raise max.poll.interval.ms to 600000ms",
+        "Enforce event_id idempotency key constraint in webhook sink"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 7 prior transcripts, consuming 12,363 tokens ($0.0399) to reach quality 0.82 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Notification Kafka consumers flapping with duplicate email/SMS alerts CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 7 prior transcripts.",
+          "prompt_tokens": 3943,
+          "completion_tokens": 68,
+          "total_tokens": 4011,
+          "latency_ms": 390.06,
+          "decision_rationale": "Matched incident INC-203 to cluster kafka-rebalance-storm via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 3920,
+          "completion_tokens": 68,
+          "total_tokens": 3988,
+          "latency_ms": 388.8,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "kafka-rebalance-storm",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 3941,
+          "completion_tokens": 63,
+          "total_tokens": 4004,
+          "latency_ms": 384.2,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-203",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 328,
+          "completion_tokens": 32,
+          "total_tokens": 360,
+          "latency_ms": 149.84,
+          "decision_rationale": "Scored resolution at 0.82; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-204",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-204",
+      "task_title": "Subscription renewal service hitting PgBouncer pool timeout during tax API calls",
+      "cluster": "pg-pool-exhaustion",
+      "mode": "baseline",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:11Z",
+      "completed_at": "2026-12-05T09:53:11Z",
+      "total_prompt_tokens": 12986,
+      "total_completion_tokens": 232,
+      "total_tokens": 13218,
+      "estimated_cost_usd": 0.042438,
+      "total_latency_ms": 1361.02,
+      "quality_score": 0.943,
+      "root_cause_identified": "Leaked ORM transactions left idle in transaction during external HTTP calls exhausting PgBouncer connection pool",
+      "recommended_actions": [
+        "Terminate leaked idle-in-transaction sessions via pg_terminate_backend",
+        "Set idle_in_transaction_session_timeout = '30s' at DB level",
+        "Move external HTTP/RPC calls outside open SQL transaction blocks"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 8 prior transcripts, consuming 13,218 tokens ($0.0424) to reach quality 0.94 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Subscription renewal service hitting PgBouncer pool timeout during tax API calls PoolTimeoutError: connection pool exhausted | idle in transaction > 60s",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 8 prior transcripts.",
+          "prompt_tokens": 4232,
+          "completion_tokens": 69,
+          "total_tokens": 4301,
+          "latency_ms": 407.11,
+          "decision_rationale": "Matched incident INC-204 to cluster pg-pool-exhaustion via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "PoolTimeoutError: connection pool exhausted | idle in transaction > 60s",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 4201,
+          "completion_tokens": 63,
+          "total_tokens": 4264,
+          "latency_ms": 398.5,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "pg-pool-exhaustion",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 4218,
+          "completion_tokens": 68,
+          "total_tokens": 4286,
+          "latency_ms": 405.19,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-204",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 335,
+          "completion_tokens": 32,
+          "total_tokens": 367,
+          "latency_ms": 150.22,
+          "decision_rationale": "Scored resolution at 0.94; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-205",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-205",
+      "task_title": "Fraud scoring sidecars rejecting checkout calls with x509 unknown authority",
+      "cluster": "tls-mtls-chain-expiry",
+      "mode": "baseline",
+      "round_num": 2,
+      "started_at": "2026-12-05T09:53:11Z",
+      "completed_at": "2026-12-05T09:53:11Z",
+      "total_prompt_tokens": 13794,
+      "total_completion_tokens": 220,
+      "total_tokens": 14014,
+      "estimated_cost_usd": 0.044682,
+      "total_latency_ms": 1391.67,
+      "quality_score": 0.8134,
+      "root_cause_identified": "Intermediate mTLS CA rotation did not propagate dual-root trust bundle to older Envoy sidecars",
+      "recommended_actions": [
+        "Verify leaf and intermediate cert chain mismatch using openssl s_client",
+        "Publish dual-root trust bundle with old and new intermediate CAs",
+        "Rolling restart stale sidecar proxies to reload merged SDS trust store"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 9 prior transcripts, consuming 14,014 tokens ($0.0447) to reach quality 0.81 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Fraud scoring sidecars rejecting checkout calls with x509 unknown authority x509: certificate signed by unknown authority | CERTIFICATE_VERIFY_FAILED",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 9 prior transcripts.",
+          "prompt_tokens": 4505,
+          "completion_tokens": 68,
+          "total_tokens": 4573,
+          "latency_ms": 420.97,
+          "decision_rationale": "Matched incident INC-205 to cluster tls-mtls-chain-expiry via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "x509: certificate signed by unknown authority | CERTIFICATE_VERIFY_FAILED",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 4478,
+          "completion_tokens": 60,
+          "total_tokens": 4538,
+          "latency_ms": 410.29,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "tls-mtls-chain-expiry",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 4497,
+          "completion_tokens": 60,
+          "total_tokens": 4557,
+          "latency_ms": 411.34,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-205",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 314,
+          "completion_tokens": 32,
+          "total_tokens": 346,
+          "latency_ms": 149.07,
+          "decision_rationale": "Scored resolution at 0.81; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-301",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-301",
+      "task_title": "Analytics YugabyteDB write stall in eu-central-1 during nightly ETL",
+      "cluster": "yb-tserver-raft-lag",
+      "mode": "baseline",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:11Z",
+      "completed_at": "2026-12-05T09:53:11Z",
+      "total_prompt_tokens": 14671,
+      "total_completion_tokens": 243,
+      "total_tokens": 14914,
+      "estimated_cost_usd": 0.047658,
+      "total_latency_ms": 1466.36,
+      "quality_score": 0.9338,
+      "root_cause_identified": "RocksDB SST compaction backpressure saturating NVMe IOPS causing Raft leader lease timeouts",
+      "recommended_actions": [
+        "Inspect yb-tserver /metrics for rocksdb_num_files_at_level0 and NVMe queue depth",
+        "Throttle rocksdb_max_background_compactions via yb-ts-cli",
+        "Rebalance tablet leaders away from saturated AZ using yb-admin set_preferred_zones"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 10 prior transcripts, consuming 14,914 tokens ($0.0477) to reach quality 0.93 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Analytics YugabyteDB write stall in eu-central-1 during nightly ETL RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=52GB",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 10 prior transcripts.",
+          "prompt_tokens": 4788,
+          "completion_tokens": 74,
+          "total_tokens": 4862,
+          "latency_ms": 443.44,
+          "decision_rationale": "Matched incident INC-301 to cluster yb-tserver-raft-lag via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "RaftGroup::AppendEntries timeout > 1500ms | rocksdb_pending_compaction_bytes=52GB",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 4760,
+          "completion_tokens": 62,
+          "total_tokens": 4822,
+          "latency_ms": 428.1,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "yb-tserver-raft-lag",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 4769,
+          "completion_tokens": 75,
+          "total_tokens": 4844,
+          "latency_ms": 443.55,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-301",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 354,
+          "completion_tokens": 32,
+          "total_tokens": 386,
+          "latency_ms": 151.27,
+          "decision_rationale": "Scored resolution at 0.93; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-302",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-302",
+      "task_title": "Partner GraphQL Gateway failing auth with unknown kid after emergency key roll",
+      "cluster": "oauth-jwks-rotation",
+      "mode": "baseline",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:11Z",
+      "completed_at": "2026-12-05T09:53:11Z",
+      "total_prompt_tokens": 15521,
+      "total_completion_tokens": 226,
+      "total_tokens": 15747,
+      "estimated_cost_usd": 0.049953,
+      "total_latency_ms": 1493.56,
+      "quality_score": 0.8039,
+      "root_cause_identified": "Stale in-memory JWKS cache on gateway pods missing newly rotated IdP signing kid",
+      "recommended_actions": [
+        "Verify new kid is live at IdP .well-known/jwks.json",
+        "Trigger immediate JWKS cache invalidation on gateway pods",
+        "Enable unknown-kid eager refetch with rate-limit guard"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 11 prior transcripts, consuming 15,747 tokens ($0.0500) to reach quality 0.80 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Partner GraphQL Gateway failing auth with unknown kid after emergency key roll JWTVerificationError: unknown kid='rsa-emerg-09' | HTTP 401",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 11 prior transcripts.",
+          "prompt_tokens": 5075,
+          "completion_tokens": 70,
+          "total_tokens": 5145,
+          "latency_ms": 454.62,
+          "decision_rationale": "Matched incident INC-302 to cluster oauth-jwks-rotation via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "JWTVerificationError: unknown kid='rsa-emerg-09' | HTTP 401",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 5053,
+          "completion_tokens": 63,
+          "total_tokens": 5116,
+          "latency_ms": 445.37,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "oauth-jwks-rotation",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 5071,
+          "completion_tokens": 61,
+          "total_tokens": 5132,
+          "latency_ms": 444.06,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-302",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 322,
+          "completion_tokens": 32,
+          "total_tokens": 354,
+          "latency_ms": 149.51,
+          "decision_rationale": "Scored resolution at 0.80; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-303",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-303",
+      "task_title": "Shipping label Kafka group rebalancing continuously with duplicate carrier bookings",
+      "cluster": "kafka-rebalance-storm",
+      "mode": "baseline",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:11Z",
+      "completed_at": "2026-12-05T09:53:11Z",
+      "total_prompt_tokens": 16351,
+      "total_completion_tokens": 231,
+      "total_tokens": 16582,
+      "estimated_cost_usd": 0.052518,
+      "total_latency_ms": 1544.95,
+      "quality_score": 0.7993,
+      "root_cause_identified": "Slow synchronous carrier HTTP calls exceeding max.poll.interval.ms causing Kafka rebalance storms and duplicate deliveries",
+      "recommended_actions": [
+        "Switch partition assignor to CooperativeStickyAssignor",
+        "Lower max.poll.records to 100 and raise max.poll.interval.ms to 600000ms",
+        "Enforce event_id idempotency key constraint in webhook sink"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 12 prior transcripts, consuming 16,582 tokens ($0.0525) to reach quality 0.80 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Shipping label Kafka group rebalancing continuously with duplicate carrier bookings CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 12 prior transcripts.",
+          "prompt_tokens": 5347,
+          "completion_tokens": 68,
+          "total_tokens": 5415,
+          "latency_ms": 467.28,
+          "decision_rationale": "Matched incident INC-303 to cluster kafka-rebalance-storm via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "CommitFailedException: member revoked | max.poll.interval.ms exceeded",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 5330,
+          "completion_tokens": 68,
+          "total_tokens": 5398,
+          "latency_ms": 466.35,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "kafka-rebalance-storm",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 5350,
+          "completion_tokens": 63,
+          "total_tokens": 5413,
+          "latency_ms": 461.7,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-303",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 324,
+          "completion_tokens": 32,
+          "total_tokens": 356,
+          "latency_ms": 149.62,
+          "decision_rationale": "Scored resolution at 0.80; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-304",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-304",
+      "task_title": "Payouts API saturating YSQL PgBouncer pool with idle-in-transaction sessions",
+      "cluster": "pg-pool-exhaustion",
+      "mode": "baseline",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:11Z",
+      "completed_at": "2026-12-05T09:53:11Z",
+      "total_prompt_tokens": 17198,
+      "total_completion_tokens": 230,
+      "total_tokens": 17428,
+      "estimated_cost_usd": 0.055044,
+      "total_latency_ms": 1590.4,
+      "quality_score": 0.92,
+      "root_cause_identified": "Leaked ORM transactions left idle in transaction during external HTTP calls exhausting PgBouncer connection pool",
+      "recommended_actions": [
+        "Terminate leaked idle-in-transaction sessions via pg_terminate_backend",
+        "Set idle_in_transaction_session_timeout = '30s' at DB level",
+        "Move external HTTP/RPC calls outside open SQL transaction blocks"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 13 prior transcripts, consuming 17,428 tokens ($0.0550) to reach quality 0.92 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Payouts API saturating YSQL PgBouncer pool with idle-in-transaction sessions PoolTimeoutError: connection pool exhausted | 95% idle in transaction",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 13 prior transcripts.",
+          "prompt_tokens": 5634,
+          "completion_tokens": 68,
+          "total_tokens": 5702,
+          "latency_ms": 483.07,
+          "decision_rationale": "Matched incident INC-304 to cluster pg-pool-exhaustion via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "PoolTimeoutError: connection pool exhausted | 95% idle in transaction",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 5610,
+          "completion_tokens": 63,
+          "total_tokens": 5673,
+          "latency_ms": 476.0,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "pg-pool-exhaustion",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 5629,
+          "completion_tokens": 67,
+          "total_tokens": 5696,
+          "latency_ms": 481.65,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-304",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 325,
+          "completion_tokens": 32,
+          "total_tokens": 357,
+          "latency_ms": 149.68,
+          "decision_rationale": "Scored resolution at 0.92; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    },
+    {
+      "trace_id": "tr-baseline-inc-305",
+      "datapack_id": "memogrid-enterprise-ops",
+      "task_id": "INC-305",
+      "task_title": "Reporting mesh mTLS failures after regional intermediate CA rollover",
+      "cluster": "tls-mtls-chain-expiry",
+      "mode": "baseline",
+      "round_num": 3,
+      "started_at": "2026-12-05T09:53:12Z",
+      "completed_at": "2026-12-05T09:53:12Z",
+      "total_prompt_tokens": 17991,
+      "total_completion_tokens": 216,
+      "total_tokens": 18207,
+      "estimated_cost_usd": 0.057213,
+      "total_latency_ms": 1617.9,
+      "quality_score": 0.795,
+      "root_cause_identified": "Intermediate mTLS CA rotation did not propagate dual-root trust bundle to older Envoy sidecars",
+      "recommended_actions": [
+        "Verify leaf and intermediate cert chain mismatch using openssl s_client",
+        "Publish dual-root trust bundle with old and new intermediate CAs",
+        "Rolling restart stale sidecar proxies to reload merged SDS trust store"
+      ],
+      "reused_learning_ids": [],
+      "created_learning_id": null,
+      "artifact_id": null,
+      "explanation_60s": "[Baseline] 4 agents replayed all 8 runbooks and 14 prior transcripts, consuming 18,207 tokens ($0.0572) to reach quality 0.80 with zero cross-task learning reuse.",
+      "steps": [
+        {
+          "step_index": 1,
+          "agent_name": "TriageAgent",
+          "role": "Incident Classifier & Context Router",
+          "action": "stateless_full_corpus_triage",
+          "query": "Reporting mesh mTLS failures after regional intermediate CA rollover TLS error: 268435581 CERTIFICATE_VERIFY_FAILED | CA rollover",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Replayed all 8 runbooks + 14 prior transcripts.",
+          "prompt_tokens": 5902,
+          "completion_tokens": 66,
+          "total_tokens": 5968,
+          "latency_ms": 495.51,
+          "decision_rationale": "Matched incident INC-305 to cluster tls-mtls-chain-expiry via full-corpus scan.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 2,
+          "agent_name": "InvestigatorAgent",
+          "role": "Root-Cause & Learning Correlator",
+          "action": "stateless_root_cause_investigation",
+          "query": "TLS error: 268435581 CERTIFICATE_VERIFY_FAILED | CA rollover",
+          "retrieved_ids": [
+            "kb-yb-raft-01",
+            "kb-auth-jwks-02",
+            "kb-kafka-rebalance-03",
+            "kb-pg-pool-04",
+            "kb-tls-mtls-05",
+            "kb-cdn-cache-06",
+            "kb-k8s-oom-07",
+            "kb-dns-ndots-08"
+          ],
+          "retrieved_summary": "Full stateless replay of 8 runbooks + triage output.",
+          "prompt_tokens": 5889,
+          "completion_tokens": 58,
+          "total_tokens": 5947,
+          "latency_ms": 485.59,
+          "decision_rationale": "Derived root cause without structured cross-agent learning reuse.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 3,
+          "agent_name": "ResolverAgent",
+          "role": "Remediation Planner & Artifact Author",
+          "action": "stateless_remediation_synthesis",
+          "query": "tls-mtls-chain-expiry",
+          "retrieved_ids": [],
+          "retrieved_summary": "Replayed full runbooks + triage + investigation transcript.",
+          "prompt_tokens": 5904,
+          "completion_tokens": 60,
+          "total_tokens": 5964,
+          "latency_ms": 488.72,
+          "decision_rationale": "Generated 3 remediation steps from replayed context.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        },
+        {
+          "step_index": 4,
+          "agent_name": "AuditorAgent",
+          "role": "Quality Verifier & Memory Steward",
+          "action": "stateless_quality_audit",
+          "query": "INC-305",
+          "retrieved_ids": [],
+          "retrieved_summary": "Audited in-memory transcript only; no persistent learning written.",
+          "prompt_tokens": 296,
+          "completion_tokens": 32,
+          "total_tokens": 328,
+          "latency_ms": 148.08,
+          "decision_rationale": "Scored resolution at 0.80; no shared memory persistence.",
+          "written_ids": [],
+          "cache_or_learning_hit": false
+        }
+      ]
+    }
+  ]
+}

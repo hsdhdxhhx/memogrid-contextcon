@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MemoGrid — Multi-Agent Token Efficiency &amp; Auditability Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>MemoGrid <span class="badge">YugabyteDB Meko Context Engine</span></h1>
+        <p class="subtitle">Multi-Agent Token-Efficiency &amp; 60-Second Auditable Shared-Memory Benchmark</p>
+      </div>
+    </div>
+    <div class="meta-pills" id="metaPills"></div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Row -->
+    <section class="kpi-grid" id="kpiGrid"></section>
+
+    <!-- Charts + Datapack Graph Row -->
+    <section class="two-col">
+      <div class="card">
+        <div class="card-header">
+          <h2>Round-by-Round Token Consumption</h2>
+          <span class="pill-legend">
+            <span class="dot rose"></span> Baseline Replay
+            <span class="dot emerald"></span> Meko Shared Memory
+          </span>
+        </div>
+        <div id="roundChart" class="chart-area"></div>
+        <p class="chart-note">
+          Baseline grows linearly as raw transcripts accumulate across rounds. Meko stays flat via hybrid retrieval and cross-agent learning reuse.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Shared Meko Datapack Memory Graph</h2>
+          <span class="badge-subtle" id="datapackBadge"></span>
+        </div>
+        <div id="memoryGraph" class="memory-graph"></div>
+      </div>
+    </section>
+
+    <!-- Interactive "Explain This Decision" Inspector -->
+    <section class="card inspector-card">
+      <div class="card-header">
+        <div>
+          <h2>Explain This Decision — 60-Second Audit Inspector</h2>
+          <p class="muted">Select any incident and toggle between Meko Shared-Memory and Stateless Baseline to audit every agent turn.</p>
+        </div>
+        <div class="inspector-controls">
+          <select id="taskSelect" aria-label="Select Incident Task"></select>
+          <div class="mode-toggle" role="group" aria-label="Mode Toggle">
+            <button id="btnMeko" class="toggle-btn active" data-mode="meko">Meko Mode</button>
+            <button id="btnBaseline" class="toggle-btn" data-mode="baseline">Baseline Mode</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="traceSummary" class="trace-summary"></div>
+      <div id="traceSteps" class="trace-steps"></div>
+    </section>
+
+    <!-- Per-Task Benchmark Table -->
+    <section class="card">
+      <div class="card-header">
+        <h2>15-Task Head-to-Head Benchmark Comparison</h2>
+        <span class="muted">Click any row to inspect its full multi-agent decision trace above</span>
+      </div>
+      <div class="table-wrap">
+        <table id="taskTable">
+          <thead>
+            <tr>
+              <th>Task ID</th>
+              <th>Round</th>
+              <th>Cluster</th>
+              <th>Incident Title</th>
+              <th class="num">Baseline Tok</th>
+              <th class="num">Meko Tok</th>
+              <th class="num">Reduction</th>
+              <th class="num">Quality (B &rarr; M)</th>
+              <th>Learning Reuse</th>
+            </tr>
+          </thead>
+          <tbody id="taskTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>MemoGrid &bull; HackerEarth ContextCon: Remember Everything &bull; Powered by YugabyteDB Meko Context Engine</span>
+    <span id="generatedAt"></span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

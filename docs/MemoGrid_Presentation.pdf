@@ -1,0 +1,389 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1938 >>
+stream
+q 0.045 0.068 0.125 rg 0.00 0.00 792.00 445.00 re f Q
+q 0.180 0.800 0.950 rg 0.00 437.00 792.00 8.00 re f Q
+q 0.080 0.240 0.360 rg 1.00 w 0.180 0.800 0.950 RG 42.00 330.00 175.00 24.00 re B Q
+BT /F2 8.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 54.00 338.00 Tm (CONTEXTCON: REMEMBER EVERYTHING) Tj ET
+BT /F2 44.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 42.00 275.00 Tm (MemoGrid) Tj ET
+BT /F2 17.0 Tf 0.150 0.840 0.560 rg 1 0 0 1 42.00 242.00 Tm (Multi-Agent Token-Efficiency & Auditable Shared-Memory Benchmark Engine) Tj ET
+BT /F1 12.0 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 205.00 Tm (Powered by YugabyteDB Meko Context Engine \(Datapacks, Hybrid Context Search,) Tj ET
+BT /F1 12.0 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 189.00 Tm (Cross-Agent Learnings, Artifacts & 60-Second Auditable Decision Traces\).) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 76.00 166.00 78.00 re B Q
+BT /F2 24.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 58.00 118.00 Tm (-92.9%) Tj ET
+BT /F1 10.0 Tf 0.650 0.740 0.860 rg 1 0 0 1 58.00 94.00 Tm (Token Reduction) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 222.00 76.00 166.00 78.00 re B Q
+BT /F2 24.0 Tf 0.150 0.840 0.560 rg 1 0 0 1 238.00 118.00 Tm (-87.2%) Tj ET
+BT /F1 10.0 Tf 0.650 0.740 0.860 rg 1 0 0 1 238.00 94.00 Tm (API Cost Savings) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 402.00 76.00 166.00 78.00 re B Q
+BT /F2 24.0 Tf 0.980 0.720 0.220 rg 1 0 0 1 418.00 118.00 Tm (+0.088) Tj ET
+BT /F1 10.0 Tf 0.650 0.740 0.860 rg 1 0 0 1 418.00 94.00 Tm (Quality Improvement) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 582.00 76.00 166.00 78.00 re B Q
+BT /F2 24.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 598.00 118.00 Tm (10/15) Tj ET
+BT /F1 10.0 Tf 0.650 0.740 0.860 rg 1 0 0 1 598.00 94.00 Tm (Learning Reuse Hits) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 30.00 Tm (Tracks: Token Efficiency \(Do More with Fewer Tokens\) + Best Auditability | Author: hsdhdxhhx) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3407 >>
+stream
+q 0.045 0.068 0.125 rg 0.00 0.00 792.00 445.00 re f Q
+q 0.180 0.800 0.950 rg 0.00 439.00 792.00 6.00 re f Q
+BT /F2 22.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 42.00 401.00 Tm (The Stateless Multi-Agent Tax) Tj ET
+BT /F1 11.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 42.00 381.00 Tm (Why enterprise agent fleets burn tokens, lose accuracy, and fail compliance audits) Tj ET
+q 0.160 0.240 0.380 rg 42.00 371.00 708.00 1.00 re f Q
+BT /F1 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 18.00 Tm (MemoGrid | HackerEarth ContextCon: Remember Everything \(YugabyteDB Meko Context Engine\)) Tj ET
+BT /F2 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 706.00 18.00 Tm (Slide 2 / 8) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 110.00 226.00 230.00 re B Q
+q 0.950 0.380 0.450 rg 42.00 334.00 226.00 6.00 re f Q
+BT /F2 13.0 Tf 0.950 0.380 0.450 rg 1 0 0 1 56.00 304.00 Tm (1. O\(N^2\) Context Replay Bloat) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 274.00 Tm (Without shared memory, every) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 258.00 Tm (agent re-ingests all) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 242.00 Tm (enterprise runbooks and raw) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 226.00 Tm (prior incident transcripts on) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 210.00 Tm (every turn. Prompt tokens) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 194.00 Tm (explode linearly per task.) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 284.00 110.00 226.00 230.00 re B Q
+q 0.980 0.720 0.220 rg 284.00 334.00 226.00 6.00 re f Q
+BT /F2 13.0 Tf 0.980 0.720 0.220 rg 1 0 0 1 298.00 304.00 Tm (2. Collective Amnesia) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 298.00 274.00 Tm (When TriageAgent or) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 298.00 258.00 Tm (ResolverAgent solves a) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 298.00 242.00 Tm (recurring YugabyteDB Raft lag) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 298.00 226.00 Tm (or JWKS rotation bug,) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 298.00 210.00 Tm (stateless fleets forget it) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 298.00 194.00 Tm (immediately on the next) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 298.00 178.00 Tm (regional incident.) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 526.00 110.00 226.00 230.00 re B Q
+q 0.180 0.800 0.950 rg 526.00 334.00 226.00 6.00 re f Q
+BT /F2 13.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 540.00 304.00 Tm (3. Zero 60-Second Auditability) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 540.00 274.00 Tm (Opaque chat logs cannot tell) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 540.00 258.00 Tm (an auditor which runbook,) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 540.00 242.00 Tm (memory, or prior learning) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 540.00 226.00 Tm (justified a production) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 540.00 210.00 Tm (remediation or how many tokens) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 540.00 194.00 Tm (each agent consumed.) Tj ET
+q 0.080 0.190 0.160 rg 1.00 w 0.150 0.840 0.560 RG 42.00 48.00 708.00 44.00 re B Q
+BT /F2 11.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 58.00 66.00 Tm (MemoGrid Solution: Replace stateless replay with a shared YugabyteDB Meko Datapack & verifiable benchmark.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 3767 >>
+stream
+q 0.045 0.068 0.125 rg 0.00 0.00 792.00 445.00 re f Q
+q 0.180 0.800 0.950 rg 0.00 439.00 792.00 6.00 re f Q
+BT /F2 22.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 42.00 401.00 Tm (MemoGrid + YugabyteDB Meko Architecture) Tj ET
+BT /F1 11.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 42.00 381.00 Tm (One unified Datapack replacing 5 fragmented storage layers via MCP / REST) Tj ET
+q 0.160 0.240 0.380 rg 42.00 371.00 708.00 1.00 re f Q
+BT /F1 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 18.00 Tm (MemoGrid | HackerEarth ContextCon: Remember Everything \(YugabyteDB Meko Context Engine\)) Tj ET
+BT /F2 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 706.00 18.00 Tm (Slide 3 / 8) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.180 0.800 0.950 RG 42.00 265.00 166.00 78.00 re B Q
+BT /F2 11.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 54.00 320.00 Tm (1. TriageAgent) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 54.00 298.00 Tm (> context_search) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 54.00 282.00 Tm (> memory_add) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.180 0.800 0.950 RG 222.00 265.00 166.00 78.00 re B Q
+BT /F2 11.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 234.00 320.00 Tm (2. InvestigatorAgent) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 234.00 298.00 Tm (> search_learnings) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 234.00 282.00 Tm (> memory_search) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.180 0.800 0.950 RG 402.00 265.00 166.00 78.00 re B Q
+BT /F2 11.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 414.00 320.00 Tm (3. ResolverAgent) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 414.00 298.00 Tm (> save_artifact) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 414.00 282.00 Tm (> log_conversation) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.180 0.800 0.950 RG 582.00 265.00 166.00 78.00 re B Q
+BT /F2 11.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 594.00 320.00 Tm (4. AuditorAgent) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 594.00 298.00 Tm (> record_learning) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 594.00 282.00 Tm (> decision_traces) Tj ET
+q 0.080 0.160 0.280 rg 1.50 w 0.150 0.840 0.560 RG 42.00 165.00 708.00 74.00 re B Q
+BT /F2 13.0 Tf 0.150 0.840 0.560 rg 1 0 0 1 58.00 214.00 Tm (MekoClient Adapter \(src/memogrid/meko_client.py\)) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 192.00 Tm (Live Mode: JSON-RPC 2.0 MCP \(https://mcp.mekodata.ai/mcp\) + cloud.mekodata.ai via MEKO_API_KEY) Tj ET
+BT /F1 10.0 Tf 0.650 0.740 0.860 rg 1 0 0 1 58.00 176.00 Tm (Local Simulation Mode: Zero-credential SQLite FTS5 Hybrid BM25 + Cosine Reranker \(YugabyteDB schema\)) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 66.00 132.00 72.00 re B Q
+BT /F2 11.0 Tf 0.980 0.720 0.220 rg 1 0 0 1 54.00 112.00 Tm (Knowledge) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 54.00 90.00 Tm (8 Runbooks) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 186.00 66.00 132.00 72.00 re B Q
+BT /F2 11.0 Tf 0.980 0.720 0.220 rg 1 0 0 1 198.00 112.00 Tm (Memories) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 198.00 90.00 Tm (Agent Notes) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 330.00 66.00 132.00 72.00 re B Q
+BT /F2 11.0 Tf 0.980 0.720 0.220 rg 1 0 0 1 342.00 112.00 Tm (Learnings) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 342.00 90.00 Tm (Verified Fixes) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 474.00 66.00 132.00 72.00 re B Q
+BT /F2 11.0 Tf 0.980 0.720 0.220 rg 1 0 0 1 486.00 112.00 Tm (Artifacts) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 486.00 90.00 Tm (Plans / Reports) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 618.00 66.00 132.00 72.00 re B Q
+BT /F2 11.0 Tf 0.980 0.720 0.220 rg 1 0 0 1 630.00 112.00 Tm (Decision Traces) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 630.00 90.00 Tm (Audit Ledger) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3185 >>
+stream
+q 0.045 0.068 0.125 rg 0.00 0.00 792.00 445.00 re f Q
+q 0.180 0.800 0.950 rg 0.00 439.00 792.00 6.00 re f Q
+BT /F2 22.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 42.00 401.00 Tm (Reproducible 15-Task Benchmark Methodology) Tj ET
+BT /F1 11.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 42.00 381.00 Tm (Identical inputs, deterministic tokenizer, head-to-head Baseline vs. Meko evaluation) Tj ET
+q 0.160 0.240 0.380 rg 42.00 371.00 708.00 1.00 re f Q
+BT /F1 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 18.00 Tm (MemoGrid | HackerEarth ContextCon: Remember Everything \(YugabyteDB Meko Context Engine\)) Tj ET
+BT /F2 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 706.00 18.00 Tm (Slide 4 / 8) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 195.00 340.00 150.00 re B Q
+BT /F2 13.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 58.00 320.00 Tm (Dataset Design \(15 Incidents\)) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 296.00 Tm (* 8 detailed enterprise SRE runbooks) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 282.00 Tm (* 5 recurring root-cause clusters:) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 268.00 Tm (  - YugabyteDB Raft compaction lag) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 254.00 Tm (  - OAuth2/OIDC JWKS key rotation 401s) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 240.00 Tm (  - Kafka consumer rebalance storms) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 226.00 Tm (  - PgBouncer idle-in-transaction leaks) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 212.00 Tm (  - Service mesh mTLS CA chain expiry) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 404.00 195.00 346.00 150.00 re B Q
+BT /F2 13.0 Tf 0.150 0.840 0.560 rg 1 0 0 1 420.00 320.00 Tm (3-Round Compounding Protocol) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 296.00 Tm (* Round 1 \(Cold Start\): First 5 incidents.) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 282.00 Tm (  Meko retrieves top-1 runbook slice &) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 268.00 Tm (  AuditorAgent distills 5 shared learnings.) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 254.00 Tm (* Round 2 \(Warm Memory\): New regions/svcs.) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 240.00 Tm (  Agents reuse verified learnings directly.) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 226.00 Tm (* Round 3 \(Mature Memory\): Compounded) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 212.00 Tm (  savings vs. Baseline's growing replay.) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 58.00 708.00 114.00 re B Q
+BT /F2 13.0 Tf 0.980 0.720 0.220 rg 1 0 0 1 58.00 148.00 Tm (Transparent Metrics & Scoring) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 124.00 Tm (Every prompt and completion is measured with a deterministic subword token counter) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 108.00 Tm (\(src/memogrid/tokenizer.py\). USD cost uses standard $3/1M input & $15/1M output pricing. Quality) Tj ET
+BT /F1 10.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 92.00 Tm (\(0.0-1.0\) scores root-cause overlap + remediation action coverage + verification.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4912 >>
+stream
+q 0.045 0.068 0.125 rg 0.00 0.00 792.00 445.00 re f Q
+q 0.180 0.800 0.950 rg 0.00 439.00 792.00 6.00 re f Q
+BT /F2 22.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 42.00 401.00 Tm (Benchmark Results: Massive Token & Cost Savings) Tj ET
+BT /F1 11.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 42.00 381.00 Tm (15 enterprise tasks | Baseline vs. Meko Shared-Memory \(local mode\)) Tj ET
+q 0.160 0.240 0.380 rg 42.00 371.00 708.00 1.00 re f Q
+BT /F1 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 18.00 Tm (MemoGrid | HackerEarth ContextCon: Remember Everything \(YugabyteDB Meko Context Engine\)) Tj ET
+BT /F2 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 706.00 18.00 Tm (Slide 5 / 8) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 74.00 355.00 274.00 re B Q
+BT /F2 13.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 56.00 324.00 Tm (Head-to-Head Summary) Tj ET
+BT /F2 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 56.00 298.00 Tm (Metric) Tj ET
+BT /F2 9.5 Tf 0.950 0.380 0.450 rg 1 0 0 1 165.00 298.00 Tm (Baseline) Tj ET
+BT /F2 9.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 245.00 298.00 Tm (Meko) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 318.00 298.00 Tm (Delta) Tj ET
+q 0.065 0.100 0.175 rg 52.00 266.00 335.00 22.00 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 272.00 Tm (Total Tokens) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 165.00 272.00 Tm (184,575) Tj ET
+BT /F2 9.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 245.00 272.00 Tm (13,147) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 318.00 272.00 Tm (-92.9%) Tj ET
+q 0.065 0.100 0.175 rg 52.00 237.00 335.00 22.00 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 243.00 Tm (Avg Tokens/Task) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 165.00 243.00 Tm (12,305) Tj ET
+BT /F2 9.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 245.00 243.00 Tm (876) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 318.00 243.00 Tm (-92.9%) Tj ET
+q 0.065 0.100 0.175 rg 52.00 208.00 335.00 22.00 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 214.00 Tm (Prompt Tokens) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 165.00 214.00 Tm (181,050) Tj ET
+BT /F2 9.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 245.00 214.00 Tm (10,064) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 318.00 214.00 Tm (-94.4%) Tj ET
+q 0.065 0.100 0.175 rg 52.00 179.00 335.00 22.00 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 185.00 Tm (Total Cost \(USD\)) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 165.00 185.00 Tm ($0.5960) Tj ET
+BT /F2 9.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 245.00 185.00 Tm ($0.0764) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 318.00 185.00 Tm (-87.2%) Tj ET
+q 0.065 0.100 0.175 rg 52.00 150.00 335.00 22.00 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 156.00 Tm (Total Latency) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 165.00 156.00 Tm (19,711ms) Tj ET
+BT /F2 9.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 245.00 156.00 Tm (9,911ms) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 318.00 156.00 Tm (-49.7%) Tj ET
+q 0.065 0.100 0.175 rg 52.00 121.00 335.00 22.00 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 127.00 Tm (Avg Quality) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 165.00 127.00 Tm (0.898) Tj ET
+BT /F2 9.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 245.00 127.00 Tm (0.987) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 318.00 127.00 Tm (+0.088) Tj ET
+q 0.065 0.100 0.175 rg 52.00 92.00 335.00 22.00 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 98.00 Tm (Learning Reuses) Tj ET
+BT /F1 9.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 165.00 98.00 Tm (0/15) Tj ET
+BT /F2 9.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 245.00 98.00 Tm (10/15) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 318.00 98.00 Tm (100% R2-R3) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 412.00 74.00 338.00 274.00 re B Q
+BT /F2 13.0 Tf 0.150 0.840 0.560 rg 1 0 0 1 426.00 324.00 Tm (Tokens by Round \(Baseline vs. Meko\)) Tj ET
+q 0.950 0.380 0.450 rg 448.00 115.00 28.00 84.26 re f Q
+q 0.150 0.840 0.560 rg 482.00 115.00 28.00 9.94 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 456.00 99.00 Tm (Round 1) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 452.00 85.00 Tm (-88.2%) Tj ET
+q 0.950 0.380 0.450 rg 544.00 115.00 28.00 130.48 re f Q
+q 0.150 0.840 0.560 rg 578.00 115.00 28.00 8.92 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 552.00 99.00 Tm (Round 2) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 548.00 85.00 Tm (-93.2%) Tj ET
+q 0.950 0.380 0.450 rg 640.00 115.00 28.00 175.00 re f Q
+q 0.150 0.840 0.560 rg 674.00 115.00 28.00 8.90 re f Q
+BT /F2 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 648.00 99.00 Tm (Round 3) Tj ET
+BT /F2 9.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 644.00 85.00 Tm (-94.9%) Tj ET
+q 0.950 0.380 0.450 rg 426.00 298.00 10.00 10.00 re f Q
+BT /F1 9.0 Tf 0.650 0.740 0.860 rg 1 0 0 1 442.00 299.00 Tm (Baseline Replay) Tj ET
+q 0.150 0.840 0.560 rg 545.00 298.00 10.00 10.00 re f Q
+BT /F1 9.0 Tf 0.650 0.740 0.860 rg 1 0 0 1 561.00 299.00 Tm (Meko Datapack) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3687 >>
+stream
+q 0.045 0.068 0.125 rg 0.00 0.00 792.00 445.00 re f Q
+q 0.180 0.800 0.950 rg 0.00 439.00 792.00 6.00 re f Q
+BT /F2 22.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 42.00 401.00 Tm (Best Auditability: Understand Any Decision in < 60 Seconds) Tj ET
+BT /F1 11.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 42.00 381.00 Tm (Every multi-agent turn records retrieved IDs, token cost, rationale, and written artifacts) Tj ET
+q 0.160 0.240 0.380 rg 42.00 371.00 708.00 1.00 re f Q
+BT /F1 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 18.00 Tm (MemoGrid | HackerEarth ContextCon: Remember Everything \(YugabyteDB Meko Context Engine\)) Tj ET
+BT /F2 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 706.00 18.00 Tm (Slide 6 / 8) Tj ET
+q 0.080 0.170 0.240 rg 1.00 w 0.180 0.800 0.950 RG 42.00 276.00 708.00 72.00 re B Q
+BT /F2 11.5 Tf 0.180 0.800 0.950 rg 1 0 0 1 56.00 326.00 Tm (Live Trace: tr-meko-inc-201 | INC-201 - Inventory YugabyteDB cluster experiencing leader step-down) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 306.00 Tm ([Meko Mode  -  Learning Reuse] TriageAgent & InvestigatorAgent queried Meko Datapack) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 292.00 Tm (`memogrid-enterprise-ops` and immediately matched verified learning `lrn-da071730` \(originally) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 278.00 Tm (solved in INC-101\). ResolverAgent produced a 4-step plan \(`art-inc-201`\) and AuditorAgent verified) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 56.00 264.00 Tm (quality 0.99 in just 873 total tokens \($0.0051\).) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 214.00 708.00 38.00 re B Q
+BT /F2 10.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 54.00 234.00 Tm (Step 1: TriageAgent) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 205.00 234.00 Tm (Action: meko_context_search_triage) Tj ET
+BT /F2 9.5 Tf 0.980 0.720 0.220 rg 1 0 0 1 555.00 234.00 Tm (173 tok | 162.4ms) Tj ET
+BT /F1 8.8 Tf 0.650 0.740 0.860 rg 1 0 0 1 54.00 220.00 Tm (Refs: [lrn-da071730] | Classified INC-201 into cluster `yb-tserver-raft-lag` using precision Meko retrieval) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 168.00 708.00 38.00 re B Q
+BT /F2 10.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 54.00 188.00 Tm (Step 2: InvestigatorAgent) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 205.00 188.00 Tm (Action: meko_learning_reuse_diagnosis) Tj ET
+BT /F2 9.5 Tf 0.980 0.720 0.220 rg 1 0 0 1 555.00 188.00 Tm (265 tok | 165.4ms) Tj ET
+BT /F1 8.8 Tf 0.650 0.740 0.860 rg 1 0 0 1 54.00 174.00 Tm (Refs: [lrn-da071730, mem-56bd14d386] | Matched recurring root cause directly via learning lrn-da071730.) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 122.00 708.00 38.00 re B Q
+BT /F2 10.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 54.00 142.00 Tm (Step 3: ResolverAgent) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 205.00 142.00 Tm (Action: meko_compact_resolution_and_artifact) Tj ET
+BT /F2 9.5 Tf 0.980 0.720 0.220 rg 1 0 0 1 555.00 142.00 Tm (235 tok | 208.7ms) Tj ET
+BT /F1 8.8 Tf 0.650 0.740 0.860 rg 1 0 0 1 54.00 128.00 Tm (Refs: [lrn-da071730, mem-56bd14d386] | Produced 4-step remediation plan and persisted artifact art-inc-201.) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 76.00 708.00 38.00 re B Q
+BT /F2 10.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 54.00 96.00 Tm (Step 4: AuditorAgent) Tj ET
+BT /F1 9.5 Tf 0.950 0.970 1.000 rg 1 0 0 1 205.00 96.00 Tm (Action: meko_audit_and_learning_writeback) Tj ET
+BT /F2 9.5 Tf 0.980 0.720 0.220 rg 1 0 0 1 555.00 96.00 Tm (200 tok | 131.2ms) Tj ET
+BT /F1 8.8 Tf 0.650 0.740 0.860 rg 1 0 0 1 54.00 82.00 Tm (Refs: [lrn-da071730] | Audit PASS for INC-201: quality=0.99. Confirmed reuse of lrn-da071730.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 3002 >>
+stream
+q 0.045 0.068 0.125 rg 0.00 0.00 792.00 445.00 re f Q
+q 0.180 0.800 0.950 rg 0.00 439.00 792.00 6.00 re f Q
+BT /F2 22.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 42.00 401.00 Tm (Interactive Audit & Benchmark Web Dashboard) Tj ET
+BT /F1 11.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 42.00 381.00 Tm (Zero-build static dashboard \(web/index.html\) powered by live benchmark telemetry) Tj ET
+q 0.160 0.240 0.380 rg 42.00 371.00 708.00 1.00 re f Q
+BT /F1 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 18.00 Tm (MemoGrid | HackerEarth ContextCon: Remember Everything \(YugabyteDB Meko Context Engine\)) Tj ET
+BT /F2 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 706.00 18.00 Tm (Slide 7 / 8) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 208.00 346.00 120.00 re B Q
+q 0.180 0.800 0.950 rg 42.00 322.00 346.00 6.00 re f Q
+BT /F2 13.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 58.00 296.00 Tm (KPI & Savings Telemetry) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 272.00 Tm (Compares Baseline vs. Meko total tokens,) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 257.00 Tm (prompt reduction, USD cost savings, latency) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 242.00 Tm (drop, and quality delta at a glance.) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 404.00 208.00 346.00 120.00 re B Q
+q 0.150 0.840 0.560 rg 404.00 322.00 346.00 6.00 re f Q
+BT /F2 13.0 Tf 0.150 0.840 0.560 rg 1 0 0 1 420.00 296.00 Tm (Round & Task Bar Charts) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 272.00 Tm (Visualizes how Baseline grows O\(N\) across) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 257.00 Tm (Rounds 1-3 while Meko stays flat and compounds) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 242.00 Tm (savings through verified learning reuse.) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 42.00 70.00 346.00 120.00 re B Q
+q 0.980 0.720 0.220 rg 42.00 184.00 346.00 6.00 re f Q
+BT /F2 13.0 Tf 0.980 0.720 0.220 rg 1 0 0 1 58.00 158.00 Tm (Shared Datapack Graph) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 134.00 Tm (Displays live counts of Knowledge Docs,) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 119.00 Tm (Memories, Learnings, Artifacts, and which) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 104.00 Tm (agents authored or reused each learning.) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.160 0.240 0.380 RG 404.00 70.00 346.00 120.00 re B Q
+q 0.180 0.800 0.950 rg 404.00 184.00 346.00 6.00 re f Q
+BT /F2 13.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 420.00 158.00 Tm (Explain This Decision) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 134.00 Tm (Interactive 60-second trace inspector: click) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 119.00 Tm (any of the 15 tasks to compare Baseline vs.) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 104.00 Tm (Meko step-by-step prompts, retrieved IDs, and) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 420.00 89.00 Tm (rationale.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 2541 >>
+stream
+q 0.045 0.068 0.125 rg 0.00 0.00 792.00 445.00 re f Q
+q 0.180 0.800 0.950 rg 0.00 439.00 792.00 6.00 re f Q
+BT /F2 22.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 42.00 401.00 Tm (Zero-Friction Judge Verification & Live Meko Switch) Tj ET
+BT /F1 11.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 42.00 381.00 Tm (Run the entire 15-task benchmark, test suite, and dashboard in under 10 seconds) Tj ET
+q 0.160 0.240 0.380 rg 42.00 371.00 708.00 1.00 re f Q
+BT /F1 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 42.00 18.00 Tm (MemoGrid | HackerEarth ContextCon: Remember Everything \(YugabyteDB Meko Context Engine\)) Tj ET
+BT /F2 8.5 Tf 0.650 0.740 0.860 rg 1 0 0 1 706.00 18.00 Tm (Slide 8 / 8) Tj ET
+q 0.050 0.090 0.160 rg 1.00 w 0.180 0.800 0.950 RG 42.00 168.00 708.00 178.00 re B Q
+BT /F2 12.0 Tf 0.180 0.800 0.950 rg 1 0 0 1 58.00 322.00 Tm (Quickstart Commands \(Pure Python 3.10+  -  Zero pip install required\)) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 296.00 Tm (1. Run full 15-task benchmark \(local zero-credential Meko SQLite FTS5 mode\):) Tj ET
+BT /F2 9.8 Tf 0.150 0.840 0.560 rg 1 0 0 1 58.00 281.00 Tm (   PYTHONPATH=src python -m memogrid benchmark) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 266.00 Tm (2. Inspect any 60-second multi-agent decision trace in CLI:) Tj ET
+BT /F2 9.8 Tf 0.150 0.840 0.560 rg 1 0 0 1 58.00 251.00 Tm (   PYTHONPATH=src python -m memogrid inspect --task INC-201) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 236.00 Tm (3. Run full automated unit & end-to-end test suite:) Tj ET
+BT /F2 9.8 Tf 0.150 0.840 0.560 rg 1 0 0 1 58.00 221.00 Tm (   PYTHONPATH=src python -m unittest discover -s tests -v) Tj ET
+BT /F1 9.8 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 206.00 Tm (4. Open interactive dashboard \(or run `PYTHONPATH=src python -m memogrid serve`\):) Tj ET
+BT /F2 9.8 Tf 0.150 0.840 0.560 rg 1 0 0 1 58.00 191.00 Tm (   Open web/index.html directly in any browser) Tj ET
+q 0.085 0.125 0.215 rg 1.00 w 0.150 0.840 0.560 RG 42.00 58.00 708.00 92.00 re B Q
+BT /F2 12.5 Tf 0.150 0.840 0.560 rg 1 0 0 1 58.00 126.00 Tm (One-Variable Switch to Live YugabyteDB Meko Cloud) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 104.00 Tm (Copy .env.example to .env, set MEKO_MODE=live, MEKO_ENDPOINT=https://mcp.mekodata.ai/mcp, and) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 89.00 Tm (MEKO_API_KEY=<your-key>. MemoGrid dispatches real JSON-RPC 2.0 MCP calls to your YugabyteDB Meko) Tj ET
+BT /F1 10.0 Tf 0.950 0.970 1.000 rg 1 0 0 1 58.00 74.00 Tm (Datapack with zero code changes.) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 445] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000169 00000 n 
+0000000239 00000 n 
+0000000314 00000 n 
+0000002303 00000 n 
+0000002439 00000 n 
+0000005897 00000 n 
+0000006033 00000 n 
+0000009851 00000 n 
+0000009988 00000 n 
+0000013225 00000 n 
+0000013363 00000 n 
+0000018327 00000 n 
+0000018465 00000 n 
+0000022204 00000 n 
+0000022342 00000 n 
+0000025396 00000 n 
+0000025534 00000 n 
+0000028127 00000 n 
+trailer
+<< /Size 21 /Root 1 0 R >>
+startxref
+28265
+%%EOF
